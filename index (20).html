@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Nexora AI Tools — 200+ Free Online Tools</title>
+<meta name="description" content="200+ free online tools: AI, Image, Coding, Design, Marketing, Productivity — all free at Nexora AI Tools"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#07080F;--sur:#0E1018;--card:#13151F;--bdr:#1E2130;--acc:#7C3AED;--acc2:#06B6D4;--txt:#F1F5FF;--mut:#6B7280;--r:14px;--fn:"Inter",sans-serif;--fd:"Space Grotesk",sans-serif}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:var(--fn);overflow-x:hidden}
+#bgc{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.45}
+nav{position:sticky;top:0;z-index:100;background:rgba(7,8,15,.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--bdr);height:62px;display:flex;align-items:center;padding:0 16px;gap:12px}
+.logo{font-family:var(--fd);font-size:18px;font-weight:800;text-decoration:none;display:flex;align-items:center;gap:7px;flex-shrink:0}
+.li{width:30px;height:30px;background:linear-gradient(135deg,var(--acc),var(--acc2));border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:13px}
+.lt{background:linear-gradient(90deg,#A78BFA,#67E8F9);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.nsrch{flex:1;max-width:340px;display:flex;align-items:center;gap:7px;background:var(--card);border:1px solid var(--bdr);border-radius:40px;padding:7px 14px;cursor:text}
+.nsrch input{background:none;border:none;outline:none;color:var(--txt);font-size:12.5px;width:100%}
+.nsrch input::placeholder{color:var(--mut)}
+.nr{display:flex;gap:3px;margin-left:auto}
+.nr a{color:var(--mut);text-decoration:none;font-size:11.5px;padding:5px 9px;border-radius:7px;transition:all .2s;white-space:nowrap}
+.nr a:hover{color:var(--txt);background:var(--card)}
+.layout{display:flex;min-height:calc(100vh - 62px)}
+.sidebar{width:225px;flex-shrink:0;background:var(--sur);border-right:1px solid var(--bdr);position:sticky;top:62px;height:calc(100vh - 62px);overflow-y:auto;padding:12px 0;scrollbar-width:thin;scrollbar-color:var(--bdr) transparent;z-index:10}
+.sidebar::-webkit-scrollbar{width:3px}
+.sidebar::-webkit-scrollbar-thumb{background:var(--bdr);border-radius:3px}
+.sbh{font-size:9.5px;font-weight:600;color:var(--mut);text-transform:uppercase;letter-spacing:.08em;padding:9px 13px 4px}
+.sbi{display:flex;align-items:center;gap:8px;padding:7px 13px;cursor:pointer;transition:all .18s;border-left:2px solid transparent;text-decoration:none;color:var(--mut);font-size:12.5px;font-weight:500}
+.sbi:hover{background:rgba(124,58,237,.08);color:var(--txt);border-left-color:var(--acc)}
+.sbi.act{background:rgba(124,58,237,.12);color:#A78BFA;border-left-color:var(--acc)}
+.sbi-i{font-size:14px;width:18px;text-align:center;flex-shrink:0}
+.sbdiv{height:1px;background:var(--bdr);margin:6px 10px}
+.sbbdg{margin-left:auto;font-size:9px;font-weight:700;padding:1px 6px;border-radius:20px;text-transform:uppercase}
+.bnew{background:rgba(239,68,68,.2);color:#FCA5A5}
+.bhot{background:rgba(245,158,11,.2);color:#FCD34D}
+.bfree{background:rgba(16,185,129,.2);color:#6EE7B7}
+.bai{background:rgba(124,58,237,.2);color:#A78BFA}
+.main{flex:1;min-width:0;position:relative;z-index:1}
+.hero{text-align:center;padding:52px 20px 40px;position:relative;overflow:hidden}
+.hglow{position:absolute;top:-40px;left:50%;transform:translateX(-50%);width:480px;height:280px;background:radial-gradient(ellipse,rgba(124,58,237,.2) 0%,transparent 70%);pointer-events:none}
+.hbdg{display:inline-flex;align-items:center;gap:6px;background:rgba(124,58,237,.15);border:1px solid rgba(124,58,237,.3);color:#A78BFA;border-radius:40px;padding:5px 13px;font-size:10.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;margin-bottom:18px;animation:fu .6s ease both}
+@keyframes fu{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.hero h1{font-family:var(--fd);font-size:clamp(26px,4.5vw,54px);font-weight:800;line-height:1.08;margin-bottom:13px;animation:fu .7s .1s ease both}
+.gg{background:linear-gradient(90deg,#A78BFA,#67E8F9,#34D399);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{color:var(--mut);font-size:clamp(13px,1.5vw,15.5px);max-width:460px;margin:0 auto 26px;line-height:1.7;animation:fu .7s .2s ease both}
+.hbtns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:34px;animation:fu .7s .3s ease both}
+.bp{background:linear-gradient(135deg,var(--acc),#5B21B6);color:#fff;border:none;padding:10px 20px;border-radius:9px;font-size:12.5px;font-weight:600;cursor:pointer;transition:all .22s;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.bp:hover{transform:translateY(-2px);box-shadow:0 8px 26px rgba(124,58,237,.4)}
+.bo{background:transparent;color:var(--txt);border:1px solid var(--bdr);padding:10px 20px;border-radius:9px;font-size:12.5px;font-weight:600;cursor:pointer;transition:all .22s;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.bo:hover{border-color:var(--acc);color:#A78BFA}
+.hstats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;animation:fu .7s .4s ease both}
+.stat .sn{font-family:var(--fd);font-size:24px;font-weight:800;background:linear-gradient(135deg,var(--txt),var(--mut));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.stat .sl{font-size:10px;color:var(--mut);margin-top:2px;text-transform:uppercase;letter-spacing:.06em}
+.adslot{background:var(--sur);border:1px solid var(--bdr);border-radius:var(--r);margin:0 16px 20px;overflow:hidden}
+.adinn{padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.adinfo{display:flex;align-items:center;gap:9px}
+.adico{width:34px;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0}
+.adtit{font-size:12px;font-weight:700;color:var(--txt)}
+.adsub{font-size:10px;color:var(--mut);margin-top:1px}
+.adtags{display:flex;gap:4px;margin-top:4px;flex-wrap:wrap}
+.adtag{font-size:8.5px;padding:2px 6px;border-radius:20px;font-weight:600}
+.adbtn{padding:7px 13px;border-radius:7px;font-size:10.5px;font-weight:700;text-decoration:none;white-space:nowrap;color:#fff}
+.tbar{padding:0 16px 18px}
+.tbartit{font-size:10.5px;font-weight:600;color:var(--mut);text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px}
+.tbarrow{display:flex;gap:6px;flex-wrap:wrap}
+.tc2{display:flex;align-items:center;gap:5px;padding:6px 12px;border-radius:40px;border:1px solid var(--bdr);background:var(--card);color:var(--mut);font-size:11.5px;font-weight:500;cursor:pointer;transition:all .18s;white-space:nowrap}
+.tc2:hover,.tc2.on{border-color:var(--acc);color:#A78BFA;background:rgba(124,58,237,.1)}
+.secs{padding:0 16px 40px}
+.sec{margin-bottom:32px;display:none}
+.sec.vis{display:block}
+.sechdr{display:flex;align-items:center;gap:10px;margin-bottom:13px;padding-bottom:11px;border-bottom:1px solid var(--bdr)}
+.secico{width:36px;height:36px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
+.secnm{font-family:var(--fd);font-size:17px;font-weight:700}
+.secsub{font-size:10.5px;color:var(--mut);margin-top:1px}
+.seccnt{margin-left:auto;font-size:10.5px;color:var(--mut);background:var(--card);border:1px solid var(--bdr);padding:2px 8px;border-radius:20px}
+.subcats{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.subcat{padding:4px 12px;border-radius:40px;border:1px solid var(--bdr);background:var(--card);color:var(--mut);font-size:11px;font-weight:500;cursor:pointer;transition:all .18s}
+.subcat:hover,.subcat.on{border-color:var(--acc);color:#A78BFA;background:rgba(124,58,237,.1)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:8px}
+.tc{background:var(--card);border:1px solid var(--bdr);border-radius:var(--r);padding:13px 11px;cursor:pointer;transition:all .2s;display:flex;flex-direction:column;gap:7px;position:relative;overflow:hidden}
+.tc::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,var(--acc),var(--acc2));opacity:0;transition:opacity .2s}
+.tc:hover{border-color:rgba(124,58,237,.5);transform:translateY(-2px);box-shadow:0 7px 24px rgba(124,58,237,.12)}
+.tc:hover::after{opacity:.06}
+.tci{font-size:22px;position:relative;z-index:1}
+.tcn{font-size:12px;font-weight:600;color:var(--txt);line-height:1.3;position:relative;z-index:1}
+.tcd{font-size:10.5px;color:var(--mut);line-height:1.4;position:relative;z-index:1}
+.tbdg{position:absolute;top:8px;right:8px;font-size:8px;font-weight:700;padding:2px 6px;border-radius:20px;text-transform:uppercase;z-index:2}
+.mo{display:none;position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.78);backdrop-filter:blur(14px);align-items:center;justify-content:center;padding:12px}
+.mo.open{display:flex}
+.md{background:var(--sur);border:1px solid var(--bdr);border-radius:18px;width:min(700px,97vw);max-height:88vh;overflow:hidden;display:flex;flex-direction:column;animation:mi .25s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes mi{from{opacity:0;transform:scale(.91)}to{opacity:1;transform:scale(1)}}
+.mh{display:flex;align-items:center;gap:10px;padding:15px 18px;border-bottom:1px solid var(--bdr)}
+.mhi{font-size:24px}
+.mhx{margin-left:auto;background:var(--card);border:1px solid var(--bdr);color:var(--mut);width:28px;height:28px;border-radius:7px;cursor:pointer;font-size:13px;display:flex;align-items:center;justify-content:center;transition:all .18s}
+.mhx:hover{color:var(--txt);border-color:var(--acc)}
+.mb{padding:18px;overflow-y:auto;flex:1}
+.mad{border-radius:9px;margin-bottom:14px;overflow:hidden}
+.tui{display:flex;flex-direction:column;gap:11px}
+.lbl{font-size:10.5px;color:var(--mut);font-weight:500;text-transform:uppercase;letter-spacing:.06em;margin-bottom:3px}
+textarea,input[type=text],input[type=number],input[type=email],input[type=url],input[type=date],select{width:100%;background:var(--card);border:1px solid var(--bdr);border-radius:8px;padding:8px 11px;color:var(--txt);font-size:12.5px;font-family:var(--fn);outline:none;transition:border-color .18s;resize:vertical}
+textarea:focus,input:focus,select:focus{border-color:var(--acc)}
+textarea{min-height:95px}
+.tbtn{background:linear-gradient(135deg,var(--acc),#5B21B6);color:#fff;border:none;padding:9px 18px;border-radius:8px;font-size:12.5px;font-weight:600;cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:6px}
+.tbtn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(124,58,237,.35)}
+.tbtn2{background:var(--card);color:var(--txt);border:1px solid var(--bdr);padding:9px 15px;border-radius:8px;font-size:12.5px;font-weight:500;cursor:pointer;transition:all .18s}
+.tbtn2:hover{border-color:var(--acc);color:#A78BFA}
+.rbox{background:var(--bg);border:1px solid var(--bdr);border-radius:8px;padding:11px;font-size:12px;line-height:1.6;white-space:pre-wrap;word-break:break-all;min-height:48px;color:var(--txt);position:relative}
+.cbtn{position:absolute;top:7px;right:7px;background:var(--card);border:1px solid var(--bdr);color:var(--mut);padding:3px 9px;border-radius:5px;font-size:9.5px;cursor:pointer;transition:all .18s}
+.cbtn:hover{color:var(--acc);border-color:var(--acc)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.r3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.chips{display:flex;gap:5px;flex-wrap:wrap}
+.chip{padding:4px 11px;border-radius:40px;font-size:11px;font-weight:500;cursor:pointer;border:1px solid var(--bdr);background:var(--card);color:var(--mut);transition:all .18s}
+.chip:hover,.chip.on{background:rgba(124,58,237,.15);border-color:var(--acc);color:#A78BFA}
+.sbar{height:6px;border-radius:4px;background:var(--bdr);overflow:hidden;margin:5px 0}
+.sfill{height:100%;border-radius:4px;transition:all .4s}
+.spin{width:14px;height:14px;border:2px solid var(--bdr);border-top-color:var(--acc);border-radius:50%;animation:sp .7s linear infinite;display:inline-block}
+@keyframes sp{to{transform:rotate(360deg)}}
+.aild{display:none;align-items:center;gap:7px;color:var(--mut);font-size:11.5px}
+.aild.on{display:flex}
+#qrc{border-radius:8px;display:block;margin:0 auto;background:var(--card)}
+.rng{display:flex;align-items:center;gap:8px}
+input[type=range]{flex:1;accent-color:var(--acc)}
+.rngv{font-weight:700;color:var(--acc);min-width:28px;text-align:right}
+.so{display:none;position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.82);backdrop-filter:blur(16px)}
+.so.open{display:block}
+.smd{background:var(--sur);border:1px solid var(--bdr);border-radius:18px;width:min(620px,94vw);margin:60px auto 0;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.7)}
+.sir{display:flex;align-items:center;gap:9px;padding:15px 17px;border-bottom:1px solid var(--bdr)}
+.sir input{background:none;border:none;outline:none;color:var(--txt);font-size:14.5px;flex:1}
+.sir input::placeholder{color:var(--mut)}
+#sl{max-height:380px;overflow-y:auto;padding:6px}
+.si{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:8px;cursor:pointer;transition:background .14s;color:var(--txt)}
+.si:hover{background:var(--card)}
+.si-ic{font-size:19px;width:32px;text-align:center}
+.si-n{font-size:12.5px;font-weight:600}
+.si-c{font-size:10px;color:var(--mut);margin-top:1px}
+footer{background:var(--sur);border-top:1px solid var(--bdr);padding:32px 16px 18px;position:relative;z-index:1}
+.ftg{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:24px;margin-bottom:24px}
+.ftb p{color:var(--mut);font-size:11.5px;margin-top:8px;line-height:1.6;max-width:220px}
+.ftc h4{font-size:11.5px;font-weight:600;color:var(--txt);margin-bottom:9px}
+.ftc a{display:block;color:var(--mut);font-size:11.5px;text-decoration:none;margin-bottom:6px;transition:color .18s}
+.ftc a:hover{color:#A78BFA}
+.ftbot{border-top:1px solid var(--bdr);padding-top:16px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:7px}
+.ftbot p{color:var(--mut);font-size:10.5px}
+.mob-btn{display:none;background:var(--card);border:1px solid var(--bdr);color:var(--txt);padding:6px 12px;border-radius:7px;font-size:12px;cursor:pointer;align-items:center;gap:5px}
+@media(max-width:768px){.sidebar{display:none;position:fixed;inset:0;width:250px;z-index:150;height:100vh;top:0;overflow-y:auto}.sidebar.open{display:block}.mob-btn{display:flex}.nr{display:none}.tgrid{grid-template-columns:repeat(2,1fr)}.r2,.r3{grid-template-columns:1fr}.hero{padding:36px 12px 30px}.secs,.tbar,.adslot{margin-left:12px;margin-right:12px;padding-left:0;padding-right:0}.secs{padding-left:12px;padding-right:12px}}
+</style>
+</head>
+<body>
+<canvas id="bgc"></canvas>
+<nav>
+  <a class="logo" href="#"><div class="li">⚡</div><span class="lt">Nexora AI Tools</span></a>
+  <div class="nsrch" onclick="openSrch()">
+    <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+    <input placeholder="Search 200+ tools... (Ctrl+K)" readonly/>
+  </div>
+  <button class="mob-btn" onclick="toggleSB()">☰ Menu</button>
+  <div class="nr">
+    <a href="#" onclick="showS('trending')">🔥 Trending</a>
+    <a href="#" onclick="showS('ai-tools')">🤖 AI</a>
+    <a href="#" onclick="showS('design')">🎨 Design</a>
+    <a href="#" onclick="showS('marketing')">📈 Marketing</a>
+  </div>
+</nav>
+<div class="layout">
+<div class="sidebar" id="sb">
+<div class="sbh">🔥 Discover</div>
+<a class="sbi act" href="#" onclick="showS('all')"><span class="sbi-i">⚡</span>All Tools<span class="sbbdg bhot">200+</span></a>
+<a class="sbi" href="#" onclick="showS('trending')"><span class="sbi-i">🔥</span>Trending<span class="sbbdg bhot">HOT</span></a>
+<a class="sbi" href="#" onclick="showS('new')"><span class="sbi-i">🆕</span>New Tools<span class="sbbdg bnew">NEW</span></a>
+<a class="sbi" href="#" onclick="showS('free')"><span class="sbi-i">🆓</span>Free Tools<span class="sbbdg bfree">FREE</span></a>
+<a class="sbi" href="#" onclick="showS('top')"><span class="sbi-i">⭐</span>Top Rated</a>
+<a class="sbi" href="#" onclick="showS('editors')"><span class="sbi-i">🏆</span>Editor's Choice</a>
+<a class="sbi" href="#" onclick="showS('popular')"><span class="sbi-i">📈</span>Most Popular</a>
+<div class="sbdiv"></div>
+<div class="sbh">🤖 AI & Automation</div>
+<a class="sbi" href="#" onclick="showS('ai-tools')"><span class="sbi-i">🤖</span>AI Tools</a>
+<a class="sbi" href="#" onclick="showS('ai-image')"><span class="sbi-i">🖼️</span>AI Image</a>
+<a class="sbi" href="#" onclick="showS('ai-coding')"><span class="sbi-i">💻</span>AI Coding</a>
+<a class="sbi" href="#" onclick="showS('ai-writing')"><span class="sbi-i">✍️</span>AI Writing</a>
+<div class="sbdiv"></div>
+<div class="sbh">🎨 Creative</div>
+<a class="sbi" href="#" onclick="showS('design')"><span class="sbi-i">🎨</span>Design Tools</a>
+<a class="sbi" href="#" onclick="showS('video')"><span class="sbi-i">🎥</span>Video Tools</a>
+<a class="sbi" href="#" onclick="showS('image')"><span class="sbi-i">📸</span>Image Tools</a>
+<div class="sbdiv"></div>
+<div class="sbh">💼 Business</div>
+<a class="sbi" href="#" onclick="showS('marketing')"><span class="sbi-i">📈</span>Marketing</a>
+<a class="sbi" href="#" onclick="showS('business')"><span class="sbi-i">💼</span>Business Tools</a>
+<a class="sbi" href="#" onclick="showS('email')"><span class="sbi-i">📧</span>Email Tools</a>
+<a class="sbi" href="#" onclick="showS('productivity')"><span class="sbi-i">🚀</span>Productivity</a>
+<div class="sbdiv"></div>
+<div class="sbh">🛠️ Developer</div>
+<a class="sbi" href="#" onclick="showS('webdev')"><span class="sbi-i">🌐</span>Web Development</a>
+<a class="sbi" href="#" onclick="showS('cloud')"><span class="sbi-i">☁️</span>Cloud & Storage</a>
+<a class="sbi" href="#" onclick="showS('security')"><span class="sbi-i">🔐</span>Security Tools</a>
+<a class="sbi" href="#" onclick="showS('converters')"><span class="sbi-i">📂</span>File Converters</a>
+<div class="sbdiv"></div>
+<div class="sbh">📚 More</div>
+<a class="sbi" href="#" onclick="showS('education')"><span class="sbi-i">🎓</span>Education</a>
+<a class="sbi" href="#" onclick="showS('pdf')"><span class="sbi-i">📄</span>PDF Tools</a>
+<a class="sbi" href="#" onclick="showS('qr')"><span class="sbi-i">📱</span>QR Code Tools</a>
+<a class="sbi" href="#" onclick="showS('calculators')"><span class="sbi-i">📊</span>Calculators</a>
+<div style="height:16px"></div>
+</div>
+<div class="main">
+<div class="hero">
+  <div class="hglow"></div>
+  <div class="hbdg">⚡ 200+ Free Tools — No Signup Required</div>
+  <h1>All Your Tools.<br/><span class="gg">One Powerful Hub.</span></h1>
+  <p>AI chatbots, image generators, design tools, marketing, coding & more — 100% free, no login needed.</p>
+  <div class="hbtns">
+    <a class="bp" href="#" onclick="showS('trending')">🔥 Trending Now</a>
+    <a class="bo" href="#" onclick="openSrch();return false">🔍 Search Tools</a>
+  </div>
+  <div class="hstats">
+    <div class="stat"><div class="sn" id="cnt">0</div><div class="sl">Free Tools</div></div>
+    <div class="stat"><div class="sn">16</div><div class="sl">Categories</div></div>
+    <div class="stat"><div class="sn">0</div><div class="sl">Sign Up</div></div>
+    <div class="stat"><div class="sn">∞</div><div class="sl">Uses</div></div>
+  </div>
+</div>
+<div class="adslot">
+  <div class="adinn">
+    <div class="adinfo">
+      <div class="adico" style="background:linear-gradient(135deg,#7C3AED,#06B6D4)">⚡</div>
+      <div>
+        <div class="adtit">Nexora Technologies — Digital Marketing Agency Karachi</div>
+        <div class="adsub">Website • Social Media • AI Automation • Branding • SEO • Video Production</div>
+        <div class="adtags">
+          <span class="adtag" style="background:rgba(124,58,237,.2);color:#A78BFA">🌐 Web</span>
+          <span class="adtag" style="background:rgba(16,185,129,.2);color:#34D399">📱 Social</span>
+          <span class="adtag" style="background:rgba(245,158,11,.2);color:#FCD34D">🤖 AI</span>
+          <span class="adtag" style="background:rgba(239,68,68,.2);color:#FCA5A5">🎬 Video</span>
+          <span class="adtag" style="background:rgba(6,182,212,.2);color:#67E8F9">🎯 Google Ads</span>
+        </div>
+      </div>
+    </div>
+    <a href="https://wa.me/923112806897" target="_blank" class="adbtn" style="background:linear-gradient(135deg,#7C3AED,#06B6D4)">🚀 Free Consultation</a>
+  </div>
+</div>
+<div class="tbar">
+  <div class="tbartit">⚡ Quick Filter</div>
+  <div class="tbarrow" id="filterrow">
+    <div class="tc2 on" onclick="showS('all',this)">⚡ All</div>
+    <div class="tc2" onclick="showS('trending',this)">🔥 Trending</div>
+    <div class="tc2" onclick="showS('ai-tools',this)">🤖 AI Tools</div>
+    <div class="tc2" onclick="showS('ai-image',this)">🖼️ AI Image</div>
+    <div class="tc2" onclick="showS('ai-coding',this)">💻 AI Coding</div>
+    <div class="tc2" onclick="showS('design',this)">🎨 Design</div>
+    <div class="tc2" onclick="showS('marketing',this)">📈 Marketing</div>
+    <div class="tc2" onclick="showS('webdev',this)">🌐 Web Dev</div>
+    <div class="tc2" onclick="showS('business',this)">💼 Business</div>
+    <div class="tc2" onclick="showS('productivity',this)">🚀 Productivity</div>
+    <div class="tc2" onclick="showS('security',this)">🔐 Security</div>
+    <div class="tc2" onclick="showS('pdf',this)">📄 PDF</div>
+    <div class="tc2" onclick="showS('qr',this)">📱 QR</div>
+    <div class="tc2" onclick="showS('calculators',this)">📊 Calc</div>
+  </div>
+</div>
+<div class="secs" id="secs"></div>
+<div class="adslot" style="margin-bottom:0">
+  <div class="adinn">
+    <div class="adinfo" style="flex:1;min-width:220px">
+      <div class="adico" style="background:linear-gradient(135deg,#10B981,#7C3AED);width:40px;height:40px;font-size:18px">🚀</div>
+      <div>
+        <div class="adtit" style="font-size:13px">Grow Your Business with Nexora Technologies</div>
+        <div class="adsub">Karachi ka Trusted Digital Marketing & AI Agency</div>
+        <div class="adtags" style="margin-top:6px">
+          <span class="adtag" style="background:rgba(124,58,237,.2);color:#A78BFA">🌐 Website Development</span>
+          <span class="adtag" style="background:rgba(16,185,129,.2);color:#34D399">📱 Social Media Mgmt</span>
+          <span class="adtag" style="background:rgba(245,158,11,.2);color:#FCD34D">🤖 AI Automation</span>
+          <span class="adtag" style="background:rgba(239,68,68,.2);color:#FCA5A5">🎬 Video Production</span>
+        </div>
+      </div>
+    </div>
+    <a href="https://wa.me/923112806897" target="_blank" class="adbtn" style="background:linear-gradient(135deg,#10B981,#059669);padding:10px 18px;font-size:12px;border-radius:9px">💬 WhatsApp Now</a>
+  </div>
+</div>
+<footer>
+  <div class="ftg">
+    <div class="ftb"><a class="logo" href="#"><div class="li" style="width:26px;height:26px;font-size:11px">⚡</div><span class="lt">Nexora AI Tools</span></a><p>200+ free online tools. No signup needed. Powered by Nexora Technologies, Karachi.</p></div>
+    <div class="ftc"><h4>AI Tools</h4><a href="#" onclick="showS('ai-tools')">AI Chatbots</a><a href="#" onclick="showS('ai-image')">AI Image Gen</a><a href="#" onclick="showS('ai-coding')">AI Coding</a><a href="#" onclick="showS('ai-writing')">AI Writing</a></div>
+    <div class="ftc"><h4>Popular</h4><a href="#" onclick="showS('design')">Design Tools</a><a href="#" onclick="showS('marketing')">Marketing</a><a href="#" onclick="showS('pdf')">PDF Tools</a><a href="#" onclick="showS('calculators')">Calculators</a></div>
+    <div class="ftc"><h4>Company</h4><a href="#">About Nexora</a><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="https://wa.me/923112806897">Contact Us</a></div>
+  </div>
+  <div class="ftbot"><p>© 2025 Nexora AI Tools. All rights reserved.</p><p>Made with ❤️ by Nexora Technologies, Karachi</p></div>
+</footer>
+</div></div>
+<div class="mo" id="modal" onclick="cmoOut(event)">
+  <div class="md">
+    <div class="mh"><div class="mhi" id="mi">🔧</div><div><h2 id="mt" style="font-family:var(--fd);font-size:17px;font-weight:700"></h2><p id="mdesc" style="font-size:11px;color:var(--mut);margin-top:2px"></p></div><button class="mhx" onclick="cmo()">✕</button></div>
+    <div class="mb">
+      <div class="mad">
+        <div class="adinn" style="padding:8px 12px;background:linear-gradient(135deg,rgba(124,58,237,.1),rgba(6,182,212,.06));border-radius:9px">
+          <div class="adinfo"><div class="adico" style="background:linear-gradient(135deg,#7C3AED,#06B6D4);width:30px;height:30px;font-size:13px">⚡</div><div><div class="adtit" style="font-size:11.5px">Nexora Technologies — Karachi</div><div class="adsub">Website • Social Media • AI • Branding</div></div></div>
+          <a href="https://wa.me/923112806897" target="_blank" class="adbtn" style="background:linear-gradient(135deg,#7C3AED,#06B6D4);padding:6px 11px;font-size:10px;border-radius:7px">Contact →</a>
+        </div>
+      </div>
+      <div id="mbody"></div>
+    </div>
+  </div>
+</div>
+<div class="so" id="so" onclick="csoOut(event)">
+  <div class="smd">
+    <div class="sir"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><input id="sinp" placeholder="Search tools..." oninput="doSrch(this.value)"/><span style="font-size:10.5px;color:var(--mut);cursor:pointer" onclick="cso()">ESC</span></div>
+    <div id="sl"></div>
+  </div>
+</div>
+<script>
+// BG ANIMATION
+const cv=document.getElementById("bgc"),cx=cv.getContext("2d");let W,H,pts=[];
+function rsz(){W=cv.width=window.innerWidth;H=cv.height=window.innerHeight;pts=[];const n=Math.min(48,Math.floor(W*H/18000));for(let i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.4+.4,vx:(Math.random()-.5)*.26,vy:(Math.random()-.5)*.26,a:Math.random()*.5+.18,c:["#7C3AED","#06B6D4","#10B981","#F59E0B"][~~(Math.random()*4)]});}
+function drw(){cx.clearRect(0,0,W,H);pts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;cx.beginPath();cx.arc(p.x,p.y,p.r,0,Math.PI*2);cx.fillStyle=p.c;cx.globalAlpha=p.a;cx.fill();});cx.globalAlpha=.055;for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const dx=pts[i].x-pts[j].x,dy=pts[i].y-pts[j].y,d=Math.sqrt(dx*dx+dy*dy);if(d<95){cx.strokeStyle="#7C3AED";cx.lineWidth=.5;cx.beginPath();cx.moveTo(pts[i].x,pts[i].y);cx.lineTo(pts[j].x,pts[j].y);cx.stroke();}}cx.globalAlpha=1;requestAnimationFrame(drw);}
+window.addEventListener("resize",rsz);rsz();drw();
+function aC(el,t){let v=0;const s=()=>{v=Math.min(v+2,t);el.textContent=v+(v===t?"+":"");if(v<t)requestAnimationFrame(s);};requestAnimationFrame(s);}
+setTimeout(()=>aC(document.getElementById("cnt"),200),700);
+
+// ALL TOOLS DATA
+const CATS=[
+{id:"trending",nm:"Trending Tools",ico:"🔥",col:"#F59E0B",b:"hot",sub:["All","New","Top Rated","Editor's Choice","Most Popular"],tools:[
+{id:"chatgpt",n:"ChatGPT",i:"💬",d:"OpenAI #1 AI chatbot",ext:"https://chat.openai.com",b:"hot"},
+{id:"claude",n:"Claude AI",i:"🧠",d:"Best AI for writing",ext:"https://claude.ai",b:"hot"},
+{id:"midjourney",n:"Midjourney",i:"🎨",d:"Best AI image generator",ext:"https://midjourney.com",b:"hot"},
+{id:"gemini",n:"Gemini",i:"✨",d:"Google AI assistant",ext:"https://gemini.google.com",b:"hot"},
+{id:"grok",n:"Grok AI",i:"⚡",d:"xAI real-time AI",ext:"https://grok.com",b:"new"},
+{id:"deepseek",n:"DeepSeek",i:"🌊",d:"Open-source AI",ext:"https://chat.deepseek.com",b:"new"},
+{id:"v0dev",n:"v0 by Vercel",i:"🖥️",d:"AI UI generator",ext:"https://v0.dev",b:"new"},
+{id:"suno",n:"Suno AI",i:"🎵",d:"AI music generator",ext:"https://suno.com",b:"hot"},
+{id:"perplexity",n:"Perplexity AI",i:"🔍",d:"AI search engine",ext:"https://perplexity.ai",b:"hot"},
+{id:"runway",n:"Runway ML",i:"🎬",d:"AI video generation",ext:"https://runwayml.com",b:"hot"},
+{id:"elevenlabs",n:"ElevenLabs",i:"🔊",d:"AI voice generation",ext:"https://elevenlabs.io",b:"hot"},
+{id:"gamma",n:"Gamma App",i:"📊",d:"AI presentation maker",ext:"https://gamma.app",b:"new"},
+]},
+{id:"new",nm:"New Tools",ico:"🆕",col:"#EF4444",b:"new",sub:["All","This Week","This Month","AI","Design"],tools:[
+{id:"grok2",n:"Grok 2",i:"⚡",d:"Latest xAI model",ext:"https://grok.com",b:"new"},
+{id:"deepseek2",n:"DeepSeek R1",i:"🌊",d:"Advanced reasoning AI",ext:"https://chat.deepseek.com",b:"new"},
+{id:"v0b",n:"v0.dev",i:"🖥️",d:"AI React UI builder",ext:"https://v0.dev",b:"new"},
+{id:"gamma2",n:"Gamma",i:"📊",d:"AI slide deck maker",ext:"https://gamma.app",b:"new"},
+{id:"suno2",n:"Suno Music",i:"🎵",d:"AI music from text",ext:"https://suno.com",b:"new"},
+{id:"kling",n:"Kling AI",i:"🎬",d:"AI video generator",ext:"https://klingai.com",b:"new"},
+{id:"ideogram",n:"Ideogram AI",i:"🖼️",d:"AI image with text",ext:"https://ideogram.ai",b:"new"},
+]},
+{id:"free",nm:"Free Tools",ico:"🆓",col:"#10B981",b:"free",sub:["All","No Signup","Unlimited"],tools:[
+{id:"claude-f",n:"Claude AI Free",i:"🧠",d:"Free AI assistant",ext:"https://claude.ai",b:"free"},
+{id:"chatgpt-f",n:"ChatGPT Free",i:"💬",d:"Free AI chatbot",ext:"https://chat.openai.com",b:"free"},
+{id:"gemini-f",n:"Gemini Free",i:"✨",d:"Free Google AI",ext:"https://gemini.google.com",b:"free"},
+{id:"leonardo-f",n:"Leonardo AI",i:"🖌️",d:"Free AI image gen",ext:"https://leonardo.ai",b:"free"},
+{id:"canva-f",n:"Canva Free",i:"🎨",d:"Free design tool",ext:"https://canva.com",b:"free"},
+{id:"tinypng-f",n:"TinyPNG",i:"📦",d:"Free image compressor",ext:"https://tinypng.com",b:"free"},
+{id:"ilovepdf-f",n:"ilovePDF",i:"📄",d:"Free PDF tools",ext:"https://ilovepdf.com",b:"free"},
+{id:"removebg-f",n:"Remove.bg",i:"✂️",d:"Free BG remover",ext:"https://remove.bg",b:"free"},
+{id:"deepl-f",n:"DeepL",i:"🌍",d:"Free AI translator",ext:"https://deepl.com",b:"free"},
+{id:"grammarly-f",n:"Grammarly Free",i:"✅",d:"Free grammar checker",ext:"https://grammarly.com",b:"free"},
+]},
+{id:"top",nm:"Top Rated",ico:"⭐",col:"#F59E0B",b:"hot",sub:["All","AI","Design","Writing"],tools:[
+{id:"chatgpt-t",n:"ChatGPT",i:"💬",d:"⭐⭐⭐⭐⭐ Best AI chatbot",ext:"https://chat.openai.com",b:"hot"},
+{id:"midj-t",n:"Midjourney",i:"🎨",d:"⭐⭐⭐⭐⭐ Best AI art",ext:"https://midjourney.com",b:"hot"},
+{id:"canva-t",n:"Canva",i:"🎨",d:"⭐⭐⭐⭐⭐ Best design tool",ext:"https://canva.com",b:"hot"},
+{id:"notion-t",n:"Notion AI",i:"📝",d:"⭐⭐⭐⭐⭐ Best notes app",ext:"https://notion.so",b:"hot"},
+{id:"grm-t",n:"Grammarly",i:"✅",d:"⭐⭐⭐⭐⭐ Best grammar tool",ext:"https://grammarly.com",b:"hot"},
+{id:"figma-t",n:"Figma",i:"🖌️",d:"⭐⭐⭐⭐⭐ Best UI design",ext:"https://figma.com",b:"hot"},
+]},
+{id:"editors",nm:"Editor's Choice",ico:"🏆",col:"#8B5CF6",b:"hot",sub:["All","AI","Design","Dev"],tools:[
+{id:"claude-e",n:"Claude AI",i:"🧠",d:"🏆 Best for writing",ext:"https://claude.ai",b:"hot"},
+{id:"figma-e",n:"Figma",i:"🖌️",d:"🏆 Best UI/UX design",ext:"https://figma.com",b:"hot"},
+{id:"notion-e",n:"Notion",i:"📝",d:"🏆 Best workspace",ext:"https://notion.so",b:"hot"},
+{id:"vscode",n:"VS Code",i:"💻",d:"🏆 Best code editor",ext:"https://code.visualstudio.com",b:"hot"},
+{id:"canva-e",n:"Canva",i:"🎨",d:"🏆 Best design tool",ext:"https://canva.com",b:"hot"},
+]},
+{id:"popular",nm:"Most Popular",ico:"📈",col:"#06B6D4",b:"hot",sub:["All","AI","Design"],tools:[
+{id:"chatgpt-p",n:"ChatGPT",i:"💬",d:"100M+ users worldwide",ext:"https://chat.openai.com",b:"hot"},
+{id:"canva-p",n:"Canva",i:"🎨",d:"150M+ users worldwide",ext:"https://canva.com",b:"hot"},
+{id:"grm-p",n:"Grammarly",i:"✅",d:"30M+ daily users",ext:"https://grammarly.com",b:"hot"},
+{id:"notion-p",n:"Notion",i:"📝",d:"35M+ users",ext:"https://notion.so",b:"hot"},
+{id:"midj-p",n:"Midjourney",i:"🎨",d:"20M+ users",ext:"https://midjourney.com",b:"hot"},
+]},
+{id:"ai-tools",nm:"AI Tools",ico:"🤖",col:"#7C3AED",b:"ai",sub:["Chatbots","AI Assistants","AI Agents"],tools:[
+{id:"chatgpt2",n:"ChatGPT",i:"💬",d:"OpenAI AI chatbot",ext:"https://chat.openai.com",b:"ai"},
+{id:"claude2",n:"Claude AI",i:"🧠",d:"Best AI for writing",ext:"https://claude.ai",b:"ai"},
+{id:"gemini2",n:"Gemini",i:"✨",d:"Google AI assistant",ext:"https://gemini.google.com",b:"ai"},
+{id:"perp3",n:"Perplexity AI",i:"🔍",d:"AI-powered search",ext:"https://perplexity.ai",b:"ai"},
+{id:"grok3",n:"Grok",i:"⚡",d:"xAI real-time AI",ext:"https://grok.com",b:"ai"},
+{id:"copilot",n:"MS Copilot",i:"🪟",d:"Microsoft AI",ext:"https://copilot.microsoft.com",b:"ai"},
+{id:"deepseek3",n:"DeepSeek",i:"🌊",d:"Open-source AI",ext:"https://chat.deepseek.com",b:"ai"},
+{id:"poe",n:"Poe AI",i:"🐦",d:"Multiple AI models",ext:"https://poe.com",b:"ai"},
+{id:"pi",n:"Pi AI",i:"π",d:"Personal AI companion",ext:"https://pi.ai",b:"ai"},
+{id:"nlm",n:"NotebookLM",i:"📓",d:"Google AI research",ext:"https://notebooklm.google.com",b:"ai"},
+{id:"you",n:"You.com",i:"🌐",d:"AI search assistant",ext:"https://you.com",b:"ai"},
+{id:"meta-ai",n:"Meta AI",i:"🔵",d:"Meta AI assistant",ext:"https://meta.ai",b:"ai"},
+]},
+{id:"ai-image",nm:"AI Image Tools",ico:"🖼️",col:"#EC4899",b:"ai",sub:["Image Generator","Image Editor","Background Remover","Image Upscaler","Logo Generator"],tools:[
+{id:"midj2",n:"Midjourney",i:"🎨",d:"Best AI image gen",ext:"https://midjourney.com",b:"ai"},
+{id:"dalle",n:"DALL-E 3",i:"🖼️",d:"OpenAI image gen",ext:"https://openai.com/dall-e-3",b:"ai"},
+{id:"stable",n:"Stable Diffusion",i:"🌈",d:"Open-source AI art",ext:"https://stability.ai",b:"ai"},
+{id:"leo2",n:"Leonardo AI",i:"🖌️",d:"Free AI image creation",ext:"https://leonardo.ai",b:"ai"},
+{id:"ideo2",n:"Ideogram AI",i:"📝",d:"AI images with text",ext:"https://ideogram.ai",b:"ai"},
+{id:"firefly",n:"Adobe Firefly",i:"🔥",d:"Adobe AI image gen",ext:"https://firefly.adobe.com",b:"ai"},
+{id:"rmbg",n:"Remove.bg",i:"✂️",d:"AI background remover",ext:"https://remove.bg",b:"ai"},
+{id:"upsc",n:"Upscale.media",i:"🔭",d:"AI image upscaling 4x",ext:"https://upscale.media",b:"ai"},
+{id:"letsenh",n:"Let's Enhance",i:"✨",d:"AI image enhancer",ext:"https://letsenhance.io",b:"ai"},
+{id:"looka",n:"Looka Logo",i:"🏷️",d:"AI logo generator",ext:"https://looka.com",b:"ai"},
+{id:"brandmark",n:"Brandmark",i:"💎",d:"AI brand identity",ext:"https://brandmark.io",b:"ai"},
+{id:"palette",n:"Palette.fm",i:"🌈",d:"Colorize B&W photos",ext:"https://palette.fm",b:"ai"},
+]},
+{id:"ai-coding",nm:"AI Coding Tools",ico:"💻",col:"#06B6D4",b:"ai",sub:["Code Generator","Code Review","Bug Fixing","SQL Generator","API Tools"],tools:[
+{id:"ghcopilot",n:"GitHub Copilot",i:"🐙",d:"AI code autocomplete",ext:"https://github.com/features/copilot",b:"ai"},
+{id:"cursor",n:"Cursor AI",i:"⌨️",d:"AI-first code editor",ext:"https://cursor.sh",b:"ai"},
+{id:"claude-c",n:"Claude Code",i:"🧠",d:"AI coding assistant",ext:"https://claude.ai",b:"ai"},
+{id:"replit",n:"Replit AI",i:"💻",d:"AI coding in browser",ext:"https://replit.com",b:"ai"},
+{id:"codeium",n:"Codeium",i:"⚡",d:"Free AI code tool",ext:"https://codeium.com",b:"free"},
+{id:"tabnine",n:"Tabnine",i:"🔮",d:"AI code completion",ext:"https://tabnine.com",b:"ai"},
+{id:"v0c",n:"v0 by Vercel",i:"🖥️",d:"AI React/UI generator",ext:"https://v0.dev",b:"new"},
+{id:"ai2sql",n:"AI2sql",i:"🗄️",d:"Text to SQL generator",ext:"https://ai2sql.io",b:"ai"},
+{id:"blackbox",n:"BlackBox AI",i:"📦",d:"AI code search",ext:"https://blackbox.ai",b:"ai"},
+{id:"codepen",n:"CodePen AI",i:"🖊️",d:"AI frontend playground",ext:"https://codepen.io",b:"free"},
+]},
+{id:"ai-writing",nm:"AI Writing Tools",ico:"✍️",col:"#10B981",b:"ai",sub:["Article Writer","Blog Writer","Email Writer","Social Media","SEO"],tools:[
+{id:"ai-chat-w",n:"AI Chat Assistant",i:"💬",d:"Chat with AI"},
+{id:"ai-article",n:"Article Writer",i:"📰",d:"Full articles with AI"},
+{id:"ai-blog",n:"Blog Writer",i:"📝",d:"Blog posts with AI"},
+{id:"ai-email",n:"Email Writer",i:"📧",d:"Professional emails"},
+{id:"ai-essay",n:"Essay Writer",i:"🎓",d:"AI essay writing"},
+{id:"ai-product",n:"Product Description",i:"🛍️",d:"Product descriptions"},
+{id:"ai-fb",n:"Facebook Post",i:"📘",d:"Facebook posts"},
+{id:"ai-ig",n:"Instagram Caption",i:"📸",d:"Instagram captions"},
+{id:"ai-li",n:"LinkedIn Post",i:"💼",d:"LinkedIn posts"},
+{id:"ai-yt",n:"YouTube Script",i:"▶️",d:"YouTube video scripts"},
+{id:"ai-rw",n:"AI Rewriter",i:"🔄",d:"Rewrite content"},
+{id:"ai-sum",n:"AI Summarizer",i:"📋",d:"Summarize long texts"},
+{id:"grammar",n:"Grammar Checker",i:"✅",d:"Fix grammar errors"},
+{id:"paraphrase",n:"Paraphrasing Tool",i:"🔁",d:"Paraphrase text"},
+{id:"ai-trans",n:"AI Translator",i:"🌍",d:"Translate any language"},
+{id:"resume",n:"Resume Builder",i:"📄",d:"Build your resume"},
+{id:"cover",n:"Cover Letter",i:"✉️",d:"Cover letter writer"},
+{id:"biz-name",n:"Business Name Gen",i:"🏢",d:"Business name ideas"},
+{id:"jasper",n:"Jasper AI",i:"✍️",d:"AI content platform",ext:"https://jasper.ai",b:"ai"},
+{id:"copy-ai",n:"Copy.ai",i:"📋",d:"AI copywriting",ext:"https://copy.ai",b:"ai"},
+]},
+{id:"design",nm:"Design Tools",ico:"🎨",col:"#F59E0B",b:"free",sub:["Logo Maker","Banner Maker","Thumbnail Maker","Poster Maker","Icon Generator"],tools:[
+{id:"canva3",n:"Canva",i:"🎨",d:"Best free design tool",ext:"https://canva.com",b:"free"},
+{id:"figma3",n:"Figma",i:"🖌️",d:"Professional UI design",ext:"https://figma.com",b:"free"},
+{id:"adobex",n:"Adobe Express",i:"🅰️",d:"Quick graphic design",ext:"https://express.adobe.com",b:"free"},
+{id:"looka3",n:"Looka Logo",i:"🏷️",d:"AI logo maker",ext:"https://looka.com",b:"ai"},
+{id:"canva-logo",n:"Canva Logo",i:"🎨",d:"Free logo generator",ext:"https://canva.com/logos/",b:"free"},
+{id:"snappa",n:"Snappa",i:"📸",d:"Social media graphics",ext:"https://snappa.com",b:"free"},
+{id:"crello",n:"VistaCreate",i:"✨",d:"Design templates",ext:"https://create.vista.com",b:"free"},
+{id:"thumb-mk",n:"Thumbnail Maker",i:"▶️",d:"YouTube thumbnail maker",ext:"https://canva.com/create/youtube-thumbnails/",b:"free"},
+{id:"poster-mk",n:"PosterMyWall",i:"🖼️",d:"Poster & flyer maker",ext:"https://postermywall.com",b:"free"},
+{id:"flaticon",n:"Flaticon",i:"⭐",d:"Icons & icon generator",ext:"https://flaticon.com",b:"free"},
+{id:"photopea",n:"Photopea",i:"🎨",d:"Free Photoshop alt",ext:"https://photopea.com",b:"free"},
+{id:"pixlr",n:"Pixlr",i:"✨",d:"Online photo editor",ext:"https://pixlr.com",b:"free"},
+]},
+{id:"marketing",nm:"Marketing Tools",ico:"📈",col:"#EF4444",b:"free",sub:["SEO","Keyword Research","Email Marketing","Social Media","Analytics"],tools:[
+{id:"semrush",n:"SEMrush",i:"📈",d:"All-in-one SEO tool",ext:"https://semrush.com",b:"hot"},
+{id:"ahrefs2",n:"Ahrefs",i:"🔗",d:"SEO & backlink analysis",ext:"https://ahrefs.com",b:"hot"},
+{id:"ubersug",n:"Ubersuggest",i:"🔍",d:"Free keyword research",ext:"https://neilpatel.com/ubersuggest/",b:"free"},
+{id:"gkw",n:"Google Keyword Planner",i:"🎯",d:"Free keyword tool",ext:"https://ads.google.com/home/tools/keyword-planner/",b:"free"},
+{id:"mailchimp",n:"Mailchimp",i:"📧",d:"Email marketing",ext:"https://mailchimp.com",b:"free"},
+{id:"buffer",n:"Buffer",i:"📱",d:"Social media scheduler",ext:"https://buffer.com",b:"free"},
+{id:"hootsuite",n:"Hootsuite",i:"🦉",d:"Social media mgmt",ext:"https://hootsuite.com",b:"free"},
+{id:"ga4",n:"Google Analytics",i:"📊",d:"Website analytics",ext:"https://analytics.google.com",b:"free"},
+{id:"hotjar",n:"Hotjar",i:"🔥",d:"User behavior analytics",ext:"https://hotjar.com",b:"free"},
+{id:"mailerlite",n:"MailerLite",i:"📨",d:"Email marketing free",ext:"https://mailerlite.com",b:"free"},
+{id:"later",n:"Later",i:"📅",d:"Instagram scheduler",ext:"https://later.com",b:"free"},
+{id:"canva-s",n:"Canva Social",i:"🎨",d:"Social media designs",ext:"https://canva.com",b:"free"},
+]},
+{id:"webdev",nm:"Web Development",ico:"🌐",col:"#06B6D4",b:"free",sub:["Website Builders","Hosting","Domain Lookup","CSS Generator","HTML Editor"],tools:[
+{id:"wordpress",n:"WordPress",i:"🌐",d:"Best website builder",ext:"https://wordpress.com",b:"free"},
+{id:"wix",n:"Wix",i:"🔷",d:"Drag & drop website",ext:"https://wix.com",b:"free"},
+{id:"webflow",n:"Webflow",i:"💧",d:"Professional web design",ext:"https://webflow.com",b:"free"},
+{id:"ghpages",n:"GitHub Pages",i:"🐙",d:"Free website hosting",ext:"https://pages.github.com",b:"free"},
+{id:"netlify",n:"Netlify",i:"💻",d:"Free web hosting",ext:"https://netlify.com",b:"free"},
+{id:"vercel",n:"Vercel",i:"▲",d:"Frontend deployment",ext:"https://vercel.com",b:"free"},
+{id:"whois2",n:"Whois Lookup",i:"🌐",d:"Domain info lookup",ext:"https://who.is",b:"free"},
+{id:"cssgrad",n:"CSS Gradient Gen",i:"🎨",d:"CSS gradient generator",ext:"https://cssgradient.io",b:"free"},
+{id:"codepen2",n:"CodePen",i:"🖊️",d:"HTML/CSS/JS editor",ext:"https://codepen.io",b:"free"},
+{id:"replit2",n:"Replit",i:"💻",d:"Online code editor",ext:"https://replit.com",b:"free"},
+{id:"dns2",n:"DNS Lookup",i:"🖥️",d:"Check DNS records",ext:"https://dnschecker.org",b:"free"},
+{id:"ssl2",n:"SSL Checker",i:"🔒",d:"SSL certificate check",ext:"https://ssllabs.com/ssltest/",b:"free"},
+]},
+{id:"cloud",nm:"Cloud & Storage",ico:"☁️",col:"#8B5CF6",b:"free",sub:["Google Drive","Dropbox","File Sharing","Backup Tools"],tools:[
+{id:"gdrive",n:"Google Drive",i:"☁️",d:"Free 15GB storage",ext:"https://drive.google.com",b:"free"},
+{id:"dropbox",n:"Dropbox",i:"📦",d:"File sync & sharing",ext:"https://dropbox.com",b:"free"},
+{id:"onedrive",n:"OneDrive",i:"🔷",d:"Microsoft cloud",ext:"https://onedrive.com",b:"free"},
+{id:"mega",n:"MEGA",i:"🔒",d:"50GB free encrypted",ext:"https://mega.nz",b:"free"},
+{id:"wetransfer",n:"WeTransfer",i:"✈️",d:"Free file sharing 2GB",ext:"https://wetransfer.com",b:"free"},
+{id:"fileio",n:"File.io",i:"📁",d:"Temporary file sharing",ext:"https://file.io",b:"free"},
+{id:"gofile",n:"GoFile",i:"📂",d:"Free file hosting",ext:"https://gofile.io",b:"free"},
+{id:"pcloud",n:"pCloud",i:"☁️",d:"Lifetime cloud storage",ext:"https://pcloud.com",b:"free"},
+]},
+{id:"email",nm:"Email Tools",ico:"📧",col:"#EC4899",b:"free",sub:["Temporary Email","Email Verifier","Signature Generator","Email Tracker"],tools:[
+{id:"tempmail",n:"Temp Mail",i:"📮",d:"Temporary email",ext:"https://temp-mail.org",b:"free"},
+{id:"mailinator",n:"Mailinator",i:"📨",d:"Disposable email",ext:"https://mailinator.com",b:"free"},
+{id:"guerrilla",n:"Guerrilla Mail",i:"🥷",d:"Disposable email",ext:"https://guerrillamail.com",b:"free"},
+{id:"em-val2",n:"Email Validator",i:"✉️",d:"Validate email addresses"},
+{id:"emailsig",n:"Email Signature",i:"✒️",d:"Professional signature",ext:"https://hubspot.com/email-signature-generator",b:"free"},
+{id:"mailtrack",n:"Mailtrack",i:"👁️",d:"Email open tracker",ext:"https://mailtrack.io",b:"free"},
+{id:"hunter",n:"Hunter.io",i:"🎯",d:"Find email addresses",ext:"https://hunter.io",b:"free"},
+]},
+{id:"business",nm:"Business Tools",ico:"💼",col:"#10B981",b:"free",sub:["Invoice Generator","Resume Builder","CRM","Project Management","Time Tracking"],tools:[
+{id:"invoicegen",n:"Invoice Generator",i:"🧾",d:"Free invoice maker",ext:"https://invoicegenerator.com",b:"free"},
+{id:"resume2",n:"Resume Builder",i:"📄",d:"Build professional resume"},
+{id:"canva-cv",n:"Canva Resume",i:"🎨",d:"Beautiful resume designs",ext:"https://canva.com/resumes/",b:"free"},
+{id:"zohocrm",n:"Zoho CRM",i:"📊",d:"Free CRM",ext:"https://zoho.com/crm",b:"free"},
+{id:"notion2",n:"Notion",i:"📝",d:"All-in-one workspace",ext:"https://notion.so",b:"free"},
+{id:"trello",n:"Trello",i:"📋",d:"Project management",ext:"https://trello.com",b:"free"},
+{id:"asana",n:"Asana",i:"✅",d:"Team project tracking",ext:"https://asana.com",b:"free"},
+{id:"toggl",n:"Toggl Track",i:"⏱️",d:"Free time tracking",ext:"https://toggl.com",b:"free"},
+{id:"clockify",n:"Clockify",i:"🕐",d:"Time tracker",ext:"https://clockify.me",b:"free"},
+{id:"wave",n:"Wave Accounting",i:"💰",d:"Free accounting",ext:"https://waveapps.com",b:"free"},
+{id:"calendly",n:"Calendly",i:"📅",d:"Meeting scheduler",ext:"https://calendly.com",b:"free"},
+{id:"slack",n:"Slack",i:"💬",d:"Team communication",ext:"https://slack.com",b:"free"},
+]},
+{id:"education",nm:"Education Tools",ico:"🎓",col:"#F59E0B",b:"free",sub:["AI Study Tools","Flashcards","Note Taking","Citation Generator","Quiz Generator"],tools:[
+{id:"khan",n:"Khan Academy",i:"🎓",d:"Free online learning",ext:"https://khanacademy.org",b:"free"},
+{id:"anki",n:"Anki Flashcards",i:"📚",d:"Smart flashcard learning",ext:"https://apps.ankiweb.net",b:"free"},
+{id:"quizlet",n:"Quizlet",i:"⚡",d:"Flashcards & quizzes",ext:"https://quizlet.com",b:"free"},
+{id:"notion3",n:"Notion Notes",i:"📝",d:"AI note taking",ext:"https://notion.so",b:"free"},
+{id:"obsidian",n:"Obsidian",i:"💎",d:"Best note taking app",ext:"https://obsidian.md",b:"free"},
+{id:"citegen",n:"Citation Generator",i:"📑",d:"Free bibliography",ext:"https://citationmachine.net",b:"free"},
+{id:"quizgen",n:"Quiz Generator",i:"❓",d:"AI quiz maker"},
+{id:"wolfram",n:"Wolfram Alpha",i:"🧮",d:"Computational knowledge",ext:"https://wolframalpha.com",b:"free"},
+{id:"duolingo",n:"Duolingo",i:"🦜",d:"Language learning",ext:"https://duolingo.com",b:"free"},
+{id:"coursera",n:"Coursera Free",i:"🎒",d:"Free online courses",ext:"https://coursera.org",b:"free"},
+]},
+{id:"productivity",nm:"Productivity Tools",ico:"🚀",col:"#7C3AED",b:"free",sub:["To-Do List","Notes","Mind Maps","Calendar","Pomodoro Timer"],tools:[
+{id:"todoist",n:"Todoist",i:"✅",d:"Best to-do list app",ext:"https://todoist.com",b:"free"},
+{id:"notion4",n:"Notion",i:"📝",d:"Notes + tasks + wiki",ext:"https://notion.so",b:"free"},
+{id:"obsidian2",n:"Obsidian",i:"💎",d:"Markdown note taking",ext:"https://obsidian.md",b:"free"},
+{id:"miro",n:"Miro",i:"🗺️",d:"Online mind mapping",ext:"https://miro.com",b:"free"},
+{id:"mindmeister",n:"MindMeister",i:"🧠",d:"Mind map maker",ext:"https://mindmeister.com",b:"free"},
+{id:"gcal",n:"Google Calendar",i:"📅",d:"Free calendar",ext:"https://calendar.google.com",b:"free"},
+{id:"pomodoro",n:"Pomodoro Timer",i:"⏱️",d:"Focus & productivity timer"},
+{id:"forest",n:"Forest App",i:"🌲",d:"Focus & study timer",ext:"https://forestapp.cc",b:"free"},
+{id:"raindrop",n:"Raindrop.io",i:"💧",d:"Bookmark manager",ext:"https://raindrop.io",b:"free"},
+{id:"focusmate",n:"Focusmate",i:"🎯",d:"Accountability sessions",ext:"https://focusmate.com",b:"free"},
+]},
+{id:"video",nm:"Video Tools",ico:"🎥",col:"#EF4444",b:"free",sub:["Video Editor","Screen Recorder","Video Converter","GIF Maker","YouTube Tools"],tools:[
+{id:"capcut",n:"CapCut",i:"✂️",d:"Free video editor",ext:"https://capcut.com",b:"free"},
+{id:"clipchamp",n:"Clipchamp",i:"🎥",d:"Microsoft free video editor",ext:"https://clipchamp.com",b:"free"},
+{id:"loom",n:"Loom",i:"🔴",d:"Screen & webcam recorder",ext:"https://loom.com",b:"free"},
+{id:"obs",n:"OBS Studio",i:"🎙️",d:"Free screen recorder",ext:"https://obsproject.com",b:"free"},
+{id:"handbrake",n:"HandBrake",i:"📦",d:"Free video converter",ext:"https://handbrake.fr",b:"free"},
+{id:"ezgif",n:"EZGif",i:"🌀",d:"GIF maker & editor",ext:"https://ezgif.com",b:"free"},
+{id:"vidcut",n:"Video Cutter",i:"✂️",d:"Trim & cut videos online",ext:"https://online-video-cutter.com",b:"free"},
+{id:"veed",n:"VEED.io",i:"🎬",d:"Online video editor",ext:"https://veed.io",b:"free"},
+{id:"ytthumb",n:"YT Thumbnail DL",i:"🖼️",d:"YouTube thumbnail downloader",ext:"https://get-youtube-thumbnail.com",b:"free"},
+{id:"aisub2",n:"AI Subtitle Gen",i:"💬",d:"Auto subtitle generator",ext:"https://veed.io/tools/auto-subtitle-generator",b:"ai"},
+{id:"unscreen",n:"Unscreen",i:"🪄",d:"Video BG remover",ext:"https://unscreen.com",b:"ai"},
+{id:"runway2",n:"Runway ML",i:"🎬",d:"AI video generation",ext:"https://runwayml.com",b:"ai"},
+]},
+{id:"image",nm:"Image Tools",ico:"📸",col:"#F59E0B",b:"free",sub:["Compress","Resize","Convert","Edit","Enhance"],tools:[
+{id:"tinypng2",n:"TinyPNG",i:"📦",d:"Compress PNG & JPG",ext:"https://tinypng.com",b:"free"},
+{id:"squoosh",n:"Squoosh",i:"🔬",d:"Advanced image compressor",ext:"https://squoosh.app",b:"free"},
+{id:"iloveimg",n:"iLoveIMG",i:"🖼️",d:"All image tools",ext:"https://iloveimg.com",b:"free"},
+{id:"rmbg2",n:"Remove.bg",i:"✂️",d:"Remove image background",ext:"https://remove.bg",b:"ai"},
+{id:"photopea2",n:"Photopea",i:"🎨",d:"Free Photoshop alternative",ext:"https://photopea.com",b:"free"},
+{id:"birme",n:"BIRME",i:"📐",d:"Bulk image resizer",ext:"https://birme.net",b:"free"},
+{id:"favicon",n:"Favicon Generator",i:"⭐",d:"Create website favicon",ext:"https://favicon.io",b:"free"},
+{id:"upscale2",n:"Upscale.media",i:"🔭",d:"AI 4x image upscaler",ext:"https://upscale.media",b:"ai"},
+{id:"palette2",n:"Palette.fm",i:"🌈",d:"Colorize B&W photos",ext:"https://palette.fm",b:"ai"},
+{id:"canva-ph",n:"Canva Editor",i:"🖌️",d:"Free photo editor",ext:"https://canva.com",b:"free"},
+]},
+{id:"security",nm:"Security Tools",ico:"🔐",col:"#14B8A6",b:"free",sub:["Password Generator","Hash Tools","Encoder/Decoder","IP Tools"],tools:[
+{id:"pwd-gen",n:"Password Generator",i:"🔑",d:"Strong password generator"},
+{id:"pwd-str",n:"Password Strength",i:"💪",d:"Check password strength"},
+{id:"sha256",n:"SHA256 Generator",i:"🛡️",d:"Generate SHA256 hash"},
+{id:"sha1",n:"SHA1 Generator",i:"🔢",d:"Generate SHA1 hash"},
+{id:"b64e",n:"Base64 Encoder",i:"📤",d:"Encode to Base64"},
+{id:"b64d",n:"Base64 Decoder",i:"📥",d:"Decode from Base64"},
+{id:"url-e",n:"URL Encoder",i:"🔗",d:"Encode URL safely"},
+{id:"url-d",n:"URL Decoder",i:"🔓",d:"Decode encoded URL"},
+{id:"ip-look",n:"IP Lookup",i:"📍",d:"Find IP location info"},
+{id:"uuid",n:"UUID Generator",i:"🆔",d:"Generate unique UUIDs"},
+{id:"api-key",n:"API Key Generator",i:"🗝️",d:"Generate secure API keys"},
+{id:"rand-str",n:"Random String Gen",i:"🎲",d:"Random string generator"},
+]},
+{id:"pdf",nm:"PDF Tools",ico:"📄",col:"#EF4444",b:"free",sub:["Convert","Merge","Split","Compress","Edit"],tools:[
+{id:"pdf-word",n:"PDF to Word",i:"📝",d:"Convert PDF to Word",ext:"https://ilovepdf.com/pdf_to_word",b:"free"},
+{id:"word-pdf",n:"Word to PDF",i:"📄",d:"Word to PDF",ext:"https://ilovepdf.com/word_to_pdf",b:"free"},
+{id:"merge-pdf",n:"Merge PDF",i:"🔗",d:"Combine multiple PDFs",ext:"https://ilovepdf.com/merge_pdf",b:"free"},
+{id:"split-pdf",n:"Split PDF",i:"✂️",d:"Split PDF into files",ext:"https://ilovepdf.com/split_pdf",b:"free"},
+{id:"comp-pdf",n:"Compress PDF",i:"📦",d:"Reduce PDF size",ext:"https://ilovepdf.com/compress_pdf",b:"free"},
+{id:"pdf-jpg",n:"PDF to JPG",i:"🖼️",d:"Extract images from PDF",ext:"https://ilovepdf.com/pdf_to_jpg",b:"free"},
+{id:"jpg-pdf",n:"JPG to PDF",i:"📎",d:"Images to PDF",ext:"https://ilovepdf.com/jpg_to_pdf",b:"free"},
+{id:"rot-pdf",n:"Rotate PDF",i:"🔄",d:"Rotate PDF pages",ext:"https://ilovepdf.com/rotate_pdf",b:"free"},
+{id:"ocr-pdf",n:"OCR PDF",i:"👁️",d:"Text from scanned PDF",ext:"https://ilovepdf.com/pdf_ocr",b:"free"},
+{id:"pdf-xls",n:"PDF to Excel",i:"📊",d:"PDF to Excel",ext:"https://ilovepdf.com/pdf_to_excel",b:"free"},
+{id:"pdf-ppt",n:"PDF to PPT",i:"📽️",d:"PDF to PowerPoint",ext:"https://ilovepdf.com/pdf_to_powerpoint",b:"free"},
+{id:"edit-pdf",n:"Edit PDF",i:"✏️",d:"Edit PDF online",ext:"https://ilovepdf.com/edit_pdf",b:"free"},
+]},
+{id:"converters",nm:"File Converters",ico:"📂",col:"#8B5CF6",b:"free",sub:["Image Converter","Video Converter","Audio Converter","Document","Archive"],tools:[
+{id:"cloudconv",n:"CloudConvert",i:"☁️",d:"Convert any file format",ext:"https://cloudconvert.com",b:"free"},
+{id:"convertio",n:"Convertio",i:"🔀",d:"Online file converter",ext:"https://convertio.co",b:"free"},
+{id:"freeconv",n:"FreeConvert",i:"⚡",d:"Free file converter",ext:"https://freeconvert.com",b:"free"},
+{id:"zamzar",n:"Zamzar",i:"🔄",d:"Online file conversion",ext:"https://zamzar.com",b:"free"},
+{id:"mp3conv",n:"MP4 to MP3",i:"🎵",d:"Extract audio from video",ext:"https://yt1s.com",b:"free"},
+{id:"iloveimg3",n:"Image Converter",i:"🖼️",d:"Convert image formats",ext:"https://iloveimg.com",b:"free"},
+{id:"ilovepdf3",n:"Doc to PDF",i:"📄",d:"Document to PDF",ext:"https://ilovepdf.com",b:"free"},
+{id:"ezgif2",n:"GIF Converter",i:"🌀",d:"Video/image to GIF",ext:"https://ezgif.com",b:"free"},
+]},
+{id:"qr",nm:"QR Code Tools",ico:"📱",col:"#10B981",b:"free",sub:["URL","WiFi","WhatsApp","vCard","Social Media"],tools:[
+{id:"qr-url",n:"URL QR Code",i:"🔗",d:"Generate QR for URL"},
+{id:"qr-text",n:"Text QR Code",i:"📝",d:"Text to QR code"},
+{id:"qr-wifi",n:"WiFi QR Code",i:"📶",d:"Share WiFi via QR"},
+{id:"qr-wa",n:"WhatsApp QR",i:"💬",d:"WhatsApp chat QR"},
+{id:"qr-phone",n:"Phone QR",i:"📞",d:"Phone number QR"},
+{id:"qr-email",n:"Email QR Code",i:"📧",d:"Email QR code"},
+{id:"qr-vcard",n:"vCard QR",i:"👤",d:"Contact card QR"},
+{id:"qr-maps",n:"Google Maps QR",i:"🗺️",d:"Location QR code"},
+{id:"qr-fb",n:"Facebook QR",i:"📘",d:"Facebook page QR"},
+{id:"qr-ig",n:"Instagram QR",i:"📸",d:"Instagram QR"},
+{id:"qr-yt",n:"YouTube QR",i:"▶️",d:"YouTube channel QR"},
+{id:"qr-tg",n:"Telegram QR",i:"✈️",d:"Telegram link QR"},
+]},
+{id:"calculators",nm:"Calculators",ico:"📊",col:"#8B5CF6",b:"free",sub:["Finance","Health","Math","Time","Conversion"],tools:[
+{id:"calc-pct",n:"Percentage Calc",i:"%",d:"Percentage calculator"},
+{id:"calc-gst",n:"GST Calculator",i:"🧾",d:"Calculate GST Pakistan"},
+{id:"calc-emi",n:"EMI Calculator",i:"🏠",d:"Loan EMI calculator"},
+{id:"calc-profit",n:"Profit Calculator",i:"📈",d:"Profit & loss calc"},
+{id:"calc-disc",n:"Discount Calculator",i:"🏷️",d:"Discount price calc"},
+{id:"calc-bmi",n:"BMI Calculator",i:"⚖️",d:"Body Mass Index"},
+{id:"calc-age",n:"Age Calculator",i:"🎂",d:"Calculate exact age"},
+{id:"calc-curr",n:"Currency Converter",i:"💱",d:"Convert currencies"},
+{id:"calc-unit",n:"Unit Converter",i:"📏",d:"Convert any units"},
+{id:"calc-tax",n:"Income Tax Calc",i:"🏦",d:"Pakistan income tax"},
+{id:"calc-sal",n:"Salary Calculator",i:"💼",d:"Net salary calculator"},
+{id:"calc-fuel",n:"Fuel Cost Calc",i:"⛽",d:"Fuel cost calculator"},
+{id:"calc-sci",n:"Scientific Calc",i:"🔢",d:"Advanced calculations"},
+{id:"calc-date",n:"Date Calculator",i:"📅",d:"Days between dates"},
+{id:"calc-mort",n:"Mortgage Calc",i:"🏘️",d:"Mortgage payments"},
+]},
+];
+
+// BUILD SECTIONS
+const adV=[
+  {bg:"linear-gradient(135deg,rgba(124,58,237,.12),rgba(6,182,212,.08))",ico:"linear-gradient(135deg,#7C3AED,#06B6D4)",e:"⚡",t:"Nexora Technologies — Digital Marketing Karachi",s:"Website • Social Media • AI Automation • Branding",btn:"linear-gradient(135deg,#7C3AED,#06B6D4)",l:"🚀 Free Consultation"},
+  {bg:"linear-gradient(135deg,rgba(16,185,129,.12),rgba(124,58,237,.08))",ico:"linear-gradient(135deg,#10B981,#7C3AED)",e:"🚀",t:"Grow Your Business with Nexora",s:"Lead Generation • Google Ads • SEO — Karachi",btn:"linear-gradient(135deg,#10B981,#059669)",l:"📞 WhatsApp Now"},
+  {bg:"linear-gradient(135deg,rgba(245,158,11,.12),rgba(239,68,68,.08))",ico:"linear-gradient(135deg,#F59E0B,#EF4444)",e:"🎯",t:"Social Media Management — Nexora",s:"Facebook • Instagram • TikTok • YouTube Packages",btn:"linear-gradient(135deg,#F59E0B,#EF4444)",l:"📲 Get Quote"},
+  {bg:"linear-gradient(135deg,rgba(236,72,153,.12),rgba(124,58,237,.08))",ico:"linear-gradient(135deg,#EC4899,#7C3AED)",e:"🎬",t:"Video Production & Reels — Nexora",s:"Professional Ads • Reels • YouTube — Karachi",btn:"linear-gradient(135deg,#EC4899,#7C3AED)",l:"🎥 Order Now"},
+];
+let adI=0;
+function mkAd(){const a=adV[adI%adV.length];adI++;const d=document.createElement("div");d.className="adslot";d.style.marginBottom="18px";d.innerHTML='<div class="adinn" style="background:'+a.bg+';border-radius:9px;margin:5px"><div class="adinfo"><div class="adico" style="background:'+a.ico+'">'+a.e+'</div><div><div class="adtit">'+a.t+'</div><div class="adsub">'+a.s+'</div></div></div><a href="https://wa.me/923112806897" target="_blank" class="adbtn" style="background:'+a.btn+'">'+a.l+'</a></div>';return d;}
+const sw=document.getElementById("secs");
+const allT=[];
+const bdgM={ai:"bai",free:"bfree",hot:"bhot",new:"bnew"};
+const bdgL={ai:"AI",free:"FREE",hot:"HOT",new:"NEW"};
+CATS.forEach((cat,ci)=>{
+  const sec=document.createElement("div");
+  sec.className="sec"+(ci===0?" vis":"");
+  sec.id="sec-"+cat.id;
+  sec.dataset.id=cat.id;
+  const subH=cat.sub?'<div class="subcats">'+cat.sub.map((s,i)=>'<div class="subcat'+(i===0?" on":"")+'" onclick="filtSub(this,\''+cat.id+'\',\''+s+'\')">'+s+'</div>').join("")+'</div>':"";
+  sec.innerHTML='<div class="sechdr"><div class="secico" style="background:'+cat.col+'22;color:'+cat.col+'">'+cat.ico+'</div><div><div class="secnm">'+cat.nm+'</div><div class="secsub">'+cat.tools.length+' tools</div></div><span class="seccnt">'+cat.tools.length+'</span></div>'+subH+'<div class="tgrid" id="g-'+cat.id+'">'+cat.tools.map(t=>'<div class="tc" onclick="oT(\''+t.id+'\',\''+encodeURIComponent(JSON.stringify({id:t.id,n:t.n,i:t.i,d:t.d,ext:t.ext||"",b:t.b||"free"}))+'\')"><span class="tbdg '+(bdgM[t.b||cat.b]||"bfree")+'">'+(bdgL[t.b||cat.b]||"FREE")+'</span><div class="tci">'+t.i+'</div><div class="tcn">'+t.n+'</div><div class="tcd">'+t.d+'</div></div>').join("")+'</div>';
+  sw.appendChild(sec);
+  cat.tools.forEach(t=>allT.push({...t,catNm:cat.nm,catIco:cat.ico,catId:cat.id}));
+  if(ci>0&&ci%2===1)sw.appendChild(mkAd());
+});
+
+function showS(id,el){
+  document.querySelectorAll(".sbi").forEach(s=>s.classList.remove("act"));
+  const sbEl=document.querySelector('.sbi[onclick*="\''+id+'\'"]');
+  if(sbEl)sbEl.classList.add("act");
+  if(el){document.querySelectorAll(".tc2").forEach(c=>c.classList.remove("on"));el.classList.add("on");}
+  document.querySelectorAll(".sec").forEach(s=>s.classList.toggle("vis",id==="all"||s.dataset.id===id));
+  window.scrollTo(0,0);
+  if(document.getElementById("sb").classList.contains("open"))document.getElementById("sb").classList.remove("open");
+}
+function filtSub(el,catId,sub){
+  el.closest(".subcats").querySelectorAll(".subcat").forEach(c=>c.classList.remove("on"));el.classList.add("on");
+  const g=document.getElementById("g-"+catId);if(!g)return;
+  const q=sub.replace(/[🆕⭐🏆📈🎁]/g,"").trim().toLowerCase();
+  g.querySelectorAll(".tc").forEach(tc=>{
+    const n=(tc.querySelector(".tcn")?.textContent||"").toLowerCase();
+    const d=(tc.querySelector(".tcd")?.textContent||"").toLowerCase();
+    tc.style.display=(sub==="All"||q===""||n.includes(q)||d.includes(q))?"flex":"none";
+  });
+}
+function toggleSB(){document.getElementById("sb").classList.toggle("open");}
+
+// TOOL UIs
+const UIS={
+"ai-chat-w":()=>'<div class="tui"><div id="cb" style="background:var(--bg);border-radius:8px;padding:10px;min-height:160px;max-height:280px;overflow-y:auto;display:flex;flex-direction:column;gap:7px"><div style="color:var(--mut);font-size:11.5px;text-align:center">Assalam u Alaikum! Main Nexora AI hun 😊</div></div><div style="display:flex;gap:6px;margin-top:7px"><input type="text" id="ci" placeholder="Sawaal likhein..." onkeydown="if(event.key===\'Enter\')sMsg()" style="flex:1"/><button class="tbtn" onclick="sMsg()" style="flex-shrink:0;padding:9px 13px">Send ➤</button></div></div>',
+"qr-url":()=>'<div class="tui"><div><div class="lbl">Website URL</div><input type="url" id="qi" placeholder="https://nexoratools.com" oninput="gQR(this.value)"/></div><canvas id="qrc" width="200" height="200"></canvas><div style="display:flex;gap:6px"><button class="tbtn" onclick="dlQR()">⬇️ Download</button><button class="tbtn2" onclick="cpQR()">📋 Copy</button></div></div>',
+"qr-text":()=>'<div class="tui"><div><div class="lbl">Text / Message</div><textarea id="qi" placeholder="Text yahan..." oninput="gQR(this.value)"></textarea></div><canvas id="qrc" width="200" height="200"></canvas><button class="tbtn" onclick="dlQR()">⬇️ Download</button></div>',
+"qr-wifi":()=>'<div class="tui"><div class="r2"><div><div class="lbl">Network Name</div><input type="text" id="wssid" placeholder="WiFi Name" oninput="gWifi()"/></div><div><div class="lbl">Password</div><input type="text" id="wpass" placeholder="password" oninput="gWifi()"/></div></div><div><div class="lbl">Security</div><select id="wsec" onchange="gWifi()"><option>WPA</option><option>WEP</option><option>nopass</option></select></div><canvas id="qrc" width="200" height="200"></canvas><button class="tbtn" onclick="dlQR()">⬇️ Download</button></div>',
+"qr-wa":()=>'<div class="tui"><div><div class="lbl">Phone (+923001234567)</div><input type="text" id="wnum" placeholder="+923001234567" oninput="gQR(\'https://wa.me/\'+this.value.replace(/[^0-9]/g,\'\'))"/></div><div><div class="lbl">Default Message (optional)</div><input type="text" id="wmsg" oninput="gQR(\'https://wa.me/\'+(document.getElementById(\'wnum\').value||\'\').replace(/[^0-9]/g,\'\')+\'?text=\'+encodeURIComponent(this.value))"/></div><canvas id="qrc" width="200" height="200"></canvas><button class="tbtn" onclick="dlQR()">⬇️ Download</button></div>',
+"qr-phone":()=>'<div class="tui"><div><div class="lbl">Phone Number</div><input type="text" id="qi" placeholder="+923001234567" oninput="gQR(\'tel:\'+this.value)"/></div><canvas id="qrc" width="200" height="200"></canvas><button class="tbtn" onclick="dlQR()">⬇️ Download</button></div>',
+"qr-email":()=>'<div class="tui"><div><div class="lbl">Email Address</div><input type="email" id="qi" placeholder="you@email.com" oninput="gQR(\'mailto:\'+this.value)"/></div><canvas id="qrc" width="200" height="200"></canvas><button class="tbtn" onclick="dlQR()">⬇️ Download</button></div>',
+"qr-vcard":()=>'<div class="tui"><div class="r2"><div><div class="lbl">Full Name</div><input type="text" id="vcn" placeholder="Ali Ahmed" oninput="gVC()"/></div><div><div class="lbl">Phone</div><input type="text" id="vcp" placeholder="+923001234567" oninput="gVC()"/></div></div><div class="r2"><div><div class="lbl">Email</div><input type="email" id="vce" oninput="gVC()"/></div><div><div class="lbl">Company</div><input type="text" id="vco" placeholder="Nexora" oninput="gVC()"/></div></div><canvas id="qrc" width="200" height="200"></canvas><button class="tbtn" onclick="dlQR()">⬇️ Download</button></div>',
+"qr-maps":()=>'<div class="tui"><div><div class="lbl">Location / Address</div><input type="text" id="qi" placeholder="Karachi, Pakistan" oninput="gQR(\'https://maps.google.com/?q=\'+encodeURIComponent(this.value))"/></div><canvas id="qrc" width="200" height="200"></canvas><button class="tbtn" onclick="dlQR()">⬇️ Download</button></div>',
+"qr-fb":()=>'<div class="tui"><div><div class="lbl">Facebook Page URL</div><input type="url" id="qi" placeholder="https://facebook.com/yourpage" oninput="gQR(this.value)"/></div><canvas id="qrc" width="200" height="200"></canvas><button class="tbtn" onclick="dlQR()">⬇️ Download</button></div>',
+"qr-ig":()=>'<div class="tui"><div><div class="lbl">Instagram @username or URL</div><input type="text" id="qi" placeholder="@yourpage" oninput="gQR(this.value.startsWith(\'http\')?this.value:\'https://instagram.com/\'+this.value.replace(\'@\',\'\'))"/></div><canvas id="qrc" width="200" height="200"></canvas><button class="tbtn" onclick="dlQR()">⬇️ Download</button></div>',
+"qr-yt":()=>'<div class="tui"><div><div class="lbl">YouTube Channel URL</div><input type="url" id="qi" placeholder="https://youtube.com/@channel" oninput="gQR(this.value)"/></div><canvas id="qrc" width="200" height="200"></canvas><button class="tbtn" onclick="dlQR()">⬇️ Download</button></div>',
+"qr-tg":()=>'<div class="tui"><div><div class="lbl">Telegram @username</div><input type="text" id="qi" placeholder="@username" oninput="gQR(\'https://t.me/\'+this.value.replace(\'@\',\'\'))"/></div><canvas id="qrc" width="200" height="200"></canvas><button class="tbtn" onclick="dlQR()">⬇️ Download</button></div>',
+"calc-pct":()=>'<div class="tui"><div class="chips"><div class="chip on" onclick="sM(this,\'p1\')">X ka Y%</div><div class="chip" onclick="sM(this,\'p2\')">% Change</div><div class="chip" onclick="sM(this,\'p3\')">X is Y% of?</div></div><div id="p1"><div class="r2"><div><div class="lbl">Number</div><input type="number" id="pn"/></div><div><div class="lbl">%</div><input type="number" id="pp"/></div></div><button class="tbtn" onclick="rp1()">Calculate</button></div><div id="p2" style="display:none"><div class="r2"><div><div class="lbl">Old Value</div><input type="number" id="po"/></div><div><div class="lbl">New Value</div><input type="number" id="pnv"/></div></div><button class="tbtn" onclick="rp2()">Calculate</button></div><div id="p3" style="display:none"><div class="r2"><div><div class="lbl">X</div><input type="number" id="px"/></div><div><div class="lbl">is Y% of?</div><input type="number" id="py"/></div></div><button class="tbtn" onclick="rp3()">Calculate</button></div><div class="rbox" id="pres">Result yahan...</div></div>',
+"calc-gst":()=>'<div class="tui"><div class="r2"><div><div class="lbl">Amount (PKR)</div><input type="number" id="ga" placeholder="10000"/></div><div><div class="lbl">GST %</div><input type="number" id="gr" value="17"/></div></div><div class="chips"><div class="chip on" onclick="sGM(this,\'e\')">Add GST</div><div class="chip" onclick="sGM(this,\'i\')">Extract GST</div></div><button class="tbtn" onclick="rGST()">Calculate</button><div class="rbox" id="gres">Result yahan...</div></div>',
+"calc-emi":()=>'<div class="tui"><div class="r3"><div><div class="lbl">Loan Amount</div><input type="number" id="ep" placeholder="500000"/></div><div><div class="lbl">Interest %/yr</div><input type="number" id="er" placeholder="12"/></div><div><div class="lbl">Months</div><input type="number" id="en" placeholder="24"/></div></div><button class="tbtn" onclick="rEMI()">Calculate EMI</button><div class="rbox" id="eres">Result yahan...</div></div>',
+"calc-profit":()=>'<div class="tui"><div class="r2"><div><div class="lbl">Cost Price</div><input type="number" id="cp" placeholder="1000"/></div><div><div class="lbl">Selling Price</div><input type="number" id="sp" placeholder="1400"/></div></div><button class="tbtn" onclick="rProfit()">Calculate</button><div class="rbox" id="proft-r">Result yahan...</div></div>',
+"calc-disc":()=>'<div class="tui"><div class="r2"><div><div class="lbl">Original Price</div><input type="number" id="dp" placeholder="2000"/></div><div><div class="lbl">Discount %</div><input type="number" id="dd" placeholder="25"/></div></div><button class="tbtn" onclick="rDisc()">Calculate</button><div class="rbox" id="dres">Result yahan...</div></div>',
+"calc-bmi":()=>'<div class="tui"><div class="r2"><div><div class="lbl">Weight (kg)</div><input type="number" id="bw" placeholder="70"/></div><div><div class="lbl">Height (cm)</div><input type="number" id="bh" placeholder="175"/></div></div><button class="tbtn" onclick="rBMI()">Calculate BMI</button><div class="rbox" id="bres">Result yahan...</div></div>',
+"calc-age":()=>'<div class="tui"><div><div class="lbl">Date of Birth</div><input type="date" id="dob"/></div><button class="tbtn" onclick="rAge()">Calculate Age</button><div class="rbox" id="ares">Result yahan...</div></div>',
+"calc-curr":()=>'<div class="tui"><div class="r3"><div><div class="lbl">Amount</div><input type="number" id="ca" value="1"/></div><div><div class="lbl">From</div><select id="cf"><option value="USD">USD</option><option value="PKR" selected>PKR</option><option value="EUR">EUR</option><option value="GBP">GBP</option><option value="AED">AED</option><option value="SAR">SAR</option><option value="INR">INR</option></select></div><div><div class="lbl">To</div><select id="ct"><option value="USD" selected>USD</option><option value="PKR">PKR</option><option value="EUR">EUR</option><option value="GBP">GBP</option><option value="AED">AED</option><option value="SAR">SAR</option></select></div></div><button class="tbtn" onclick="rCurr()">Convert</button><div class="rbox" id="cres">Result yahan...</div></div>',
+"calc-unit":()=>'<div class="tui"><div><div class="lbl">Category</div><select id="ucat" onchange="updU()"><option value="length">Length</option><option value="weight">Weight</option><option value="area">Area</option><option value="volume">Volume</option><option value="speed">Speed</option></select></div><div class="r3"><div><div class="lbl">Value</div><input type="number" id="uv" value="1"/></div><div><div class="lbl">From</div><select id="uf"></select></div><div><div class="lbl">To</div><select id="ut"></select></div></div><button class="tbtn" onclick="rUnit()">Convert</button><div class="rbox" id="ures">Result yahan...</div></div>',
+"calc-tax":()=>'<div class="tui"><div><div class="lbl">Annual Income (PKR)</div><input type="number" id="ti" placeholder="1200000"/></div><p style="font-size:10.5px;color:var(--mut)">Pakistan FBR Tax Slabs 2024-25</p><button class="tbtn" onclick="rTax()">Calculate Tax</button><div class="rbox" id="tres">Result yahan...</div></div>',
+"calc-sal":()=>'<div class="tui"><div class="r2"><div><div class="lbl">Gross Salary</div><input type="number" id="sg" placeholder="50000"/></div><div><div class="lbl">Tax %</div><input type="number" id="st" value="0"/></div></div><div class="r2"><div><div class="lbl">EOBI %</div><input type="number" id="se" value="1"/></div><div><div class="lbl">Deductions</div><input type="number" id="sod" value="0"/></div></div><button class="tbtn" onclick="rSal()">Calculate Net Salary</button><div class="rbox" id="salr">Result yahan...</div></div>',
+"calc-fuel":()=>'<div class="tui"><div class="r3"><div><div class="lbl">Distance (km)</div><input type="number" id="fkm" placeholder="300"/></div><div><div class="lbl">Mileage (km/L)</div><input type="number" id="fa" placeholder="12"/></div><div><div class="lbl">Fuel Price (PKR/L)</div><input type="number" id="fp" value="290"/></div></div><button class="tbtn" onclick="rFuel()">Calculate</button><div class="rbox" id="fuelr">Result yahan...</div></div>',
+"calc-date":()=>'<div class="tui"><div class="r2"><div><div class="lbl">Start Date</div><input type="date" id="ds"/></div><div><div class="lbl">End Date</div><input type="date" id="de"/></div></div><button class="tbtn" onclick="rDate()">Calculate</button><div class="rbox" id="dtres">Result yahan...</div></div>',
+"calc-mort":()=>'<div class="tui"><div class="r3"><div><div class="lbl">Home Price</div><input type="number" id="mpr" placeholder="5000000"/></div><div><div class="lbl">Down Payment</div><input type="number" id="mdp" placeholder="1000000"/></div><div><div class="lbl">Interest %/yr</div><input type="number" id="mir" placeholder="14"/></div></div><div><div class="lbl">Term (years)</div><input type="number" id="myr" placeholder="20"/></div><button class="tbtn" onclick="rMort()">Calculate</button><div class="rbox" id="mres">Result yahan...</div></div>',
+"calc-sci":()=>'<div class="tui"><div style="background:var(--bg);border-radius:9px;padding:11px"><div id="scd" style="font-size:18px;font-weight:700;text-align:right;padding:4px;min-height:36px;color:var(--txt);word-break:break-all">0</div><div style="display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:6px">'+["sin","cos","tan","log","√","(",")","+/-","π","C","7","8","9","÷","%","4","5","6","×","⌫","1","2","3","-","=","0",".","","",""].map(k=>'<button onclick="scB(\''+k+'\')" style="padding:7px 2px;border-radius:6px;border:1px solid var(--bdr);background:'+(k==="="?"var(--acc)":k==="C"?"#7F1D1D":"var(--card)")+';color:'+(k==="="||k==="C"?"#fff":"var(--txt)")+';font-size:11px;cursor:pointer;'+(k===""?"visibility:hidden":"")+'">'+(k)+'</button>').join("")+'</div></div></div>',
+"pwd-gen":()=>'<div class="tui"><div><div class="lbl">Length: <span id="pln">16</span></div><div class="rng"><input type="range" min="6" max="64" value="16" id="prng" oninput="document.getElementById(\'pln\').textContent=this.value;gPwd()"/><span class="rngv">16</span></div></div><div class="chips"><label class="chip on"><input type="checkbox" checked id="pu" onchange="gPwd()" style="display:none"> A-Z</label><label class="chip on"><input type="checkbox" checked id="pl" onchange="gPwd()" style="display:none"> a-z</label><label class="chip on"><input type="checkbox" checked id="pnum" onchange="gPwd()" style="display:none"> 0-9</label><label class="chip on"><input type="checkbox" checked id="ps" onchange="gPwd()" style="display:none"> !@#</label></div><div class="rbox" id="pwdr" style="font-size:13px;font-family:monospace;letter-spacing:.06em">Click Generate...</div><div style="display:flex;gap:6px"><button class="tbtn" onclick="gPwd()">🔄 Generate</button><button class="tbtn2" onclick="cp2(\'pwdr\')">📋 Copy</button></div></div>',
+"pwd-str":()=>'<div class="tui"><div><div class="lbl">Enter Password</div><input type="text" id="psi" placeholder="Type password..." oninput="chkStr(this.value)"/></div><div class="sbar"><div class="sfill" id="sfill"></div></div><div class="rbox" id="sres">Strength yahan...</div></div>',
+"sha256":()=>'<div class="tui"><div><div class="lbl">Text</div><textarea id="hin" placeholder="Text yahan..."></textarea></div><button class="tbtn" onclick="gHash(\'SHA-256\',\'hout\')">Generate SHA-256</button><div class="rbox" id="hout" style="font-family:monospace;font-size:10.5px">Hash yahan...</div><button class="tbtn2" onclick="cp2(\'hout\')">📋 Copy</button></div>',
+"sha1":()=>'<div class="tui"><div><div class="lbl">Text</div><textarea id="hin" placeholder="Text yahan..."></textarea></div><button class="tbtn" onclick="gHash(\'SHA-1\',\'hout\')">Generate SHA-1</button><div class="rbox" id="hout" style="font-family:monospace;font-size:10.5px">Hash yahan...</div><button class="tbtn2" onclick="cp2(\'hout\')">📋 Copy</button></div>',
+"b64e":()=>'<div class="tui"><div><div class="lbl">Text to Encode</div><textarea id="b6i" placeholder="Text yahan..."></textarea></div><button class="tbtn" onclick="b6E()">🔒 Encode</button><div class="rbox" id="b6o" style="font-family:monospace;font-size:10.5px">Result...</div><button class="tbtn2" onclick="cp2(\'b6o\')">📋 Copy</button></div>',
+"b64d":()=>'<div class="tui"><div><div class="lbl">Base64 String</div><textarea id="b6i" placeholder="Base64 yahan..."></textarea></div><button class="tbtn" onclick="b6D()">🔓 Decode</button><div class="rbox" id="b6o">Result...</div><button class="tbtn2" onclick="cp2(\'b6o\')">📋 Copy</button></div>',
+"url-e":()=>'<div class="tui"><div><div class="lbl">URL to Encode</div><textarea id="ui" placeholder="https://example.com/path?q=hello world"></textarea></div><button class="tbtn" onclick="uE()">Encode</button><div class="rbox" id="uo" style="font-family:monospace;font-size:10.5px">Result...</div><button class="tbtn2" onclick="cp2(\'uo\')">📋 Copy</button></div>',
+"url-d":()=>'<div class="tui"><div><div class="lbl">Encoded URL</div><textarea id="ui" placeholder="https%3A%2F%2F..."></textarea></div><button class="tbtn" onclick="uD()">Decode</button><div class="rbox" id="uo">Result...</div><button class="tbtn2" onclick="cp2(\'uo\')">📋 Copy</button></div>',
+"ip-look":()=>'<div class="tui"><p style="color:var(--mut);font-size:11.5px">Aapki current IP info:</p><button class="tbtn" onclick="gIP()">🔍 Get My IP</button><div class="rbox" id="ipres">Click karein...</div></div>',
+"uuid":()=>'<div class="tui"><div><div class="lbl">How many?</div><input type="number" id="un" value="1" min="1" max="20"/></div><button class="tbtn" onclick="gUUID()">Generate UUID</button><div class="rbox" id="uuido" style="font-family:monospace;font-size:10.5px">Result...</div><button class="tbtn2" onclick="cp2(\'uuido\')">📋 Copy</button></div>',
+"api-key":()=>'<div class="tui"><div class="r2"><div><div class="lbl">Length</div><select id="akl"><option value="32">32</option><option value="64" selected>64</option><option value="128">128</option></select></div><div><div class="lbl">Format</div><select id="akf"><option value="hex">Hex</option><option value="b64" selected>Base64</option><option value="alnum">Alphanumeric</option></select></div></div><button class="tbtn" onclick="gAPIKey()">🗝️ Generate</button><div class="rbox" id="ako" style="font-family:monospace;font-size:10.5px">Key yahan...</div><button class="tbtn2" onclick="cp2(\'ako\')">📋 Copy</button></div>',
+"rand-str":()=>'<div class="tui"><div class="r2"><div><div class="lbl">Length</div><input type="number" id="rsl" value="32"/></div><div><div class="lbl">Type</div><select id="rst"><option value="alnum" selected>Letters+Numbers</option><option value="alpha">Letters Only</option><option value="num">Numbers Only</option><option value="hex">Hex</option></select></div></div><button class="tbtn" onclick="gRand()">Generate</button><div class="rbox" id="rso" style="font-family:monospace;font-size:10.5px">Result...</div><button class="tbtn2" onclick="cp2(\'rso\')">📋 Copy</button></div>',
+"em-val2":()=>'<div class="tui"><div><div class="lbl">Email Address</div><input type="text" id="emi" placeholder="example@domain.com"/></div><button class="tbtn" onclick="vEmail()">✅ Validate</button><div class="rbox" id="emres">Result yahan...</div></div>',
+"pomodoro":()=>'<div class="tui"><div style="text-align:center"><div id="pom-t" style="font-family:var(--fd);font-size:50px;font-weight:800;color:var(--acc);margin:8px 0">25:00</div><div style="color:var(--mut);font-size:11.5px;margin-bottom:14px" id="pom-lbl">Focus Time</div><div style="display:flex;gap:7px;justify-content:center"><button class="tbtn" id="pom-btn" onclick="pomTog()">▶️ Start</button><button class="tbtn2" onclick="pomRst()">🔄 Reset</button></div><div class="chips" style="margin-top:12px;justify-content:center"><div class="chip on" onclick="pomSet(25,\'Focus Time\',this)">25 min</div><div class="chip" onclick="pomSet(5,\'Short Break\',this)">5 min</div><div class="chip" onclick="pomSet(15,\'Long Break\',this)">15 min</div></div></div></div>',
+"quizgen":()=>aiUI("quizgen","Topic likhein","e.g. Pakistan History, Math","5 MCQ questions banao with answers:"),
+"resume":()=>aiUI("resume","Aapki details","Name, Experience, Skills, Education","Professional resume text format mein banao:"),
+"resume2":()=>aiUI("resume2","Aapki details","Name, Experience, Skills","Professional resume banao:"),
+"cover":()=>aiUI("cover","Job details","Job: X | Company: Y","Professional cover letter likho:"),
+"biz-name":()=>aiUI("biz-name","Business idea","e.g. Online food delivery Karachi","10 unique business names with taglines do:"),
+};
+const aiTs=["ai-article","ai-blog","ai-email","ai-essay","ai-story","ai-product","ai-fb","ai-ig","ai-li","ai-yt","ai-rw","ai-sum","grammar","paraphrase","ai-trans","ai-seo"];
+const aiP={"ai-article":"Write detailed article with headings (500+ words):","ai-blog":"Write engaging blog post (400+ words):","ai-email":"Write professional email:","ai-essay":"Write structured essay (400+ words):","ai-story":"Write engaging short story:","ai-product":"Write compelling product description:","ai-fb":"Write viral Facebook post with emojis:","ai-ig":"Write Instagram caption with hashtags:","ai-li":"Write professional LinkedIn post:","ai-yt":"Write YouTube video script:","ai-rw":"Rewrite in better way:","ai-sum":"Summarize in bullet points:","grammar":"Check grammar and show corrections:","paraphrase":"Paraphrase keeping meaning:","ai-trans":"Translate (specify target language in input):","ai-seo":"Write SEO article with keywords:"};
+const aiL={"ai-article":"Article Topic","ai-blog":"Blog Topic","ai-email":"Email Purpose","ai-essay":"Essay Topic","ai-story":"Story Idea","ai-product":"Product Details","ai-fb":"Post Topic","ai-ig":"Post Description","ai-li":"Post Topic","ai-yt":"Video Topic","ai-rw":"Text to Rewrite","ai-sum":"Text to Summarize","grammar":"Text to Check","paraphrase":"Text to Paraphrase","ai-trans":"Text + Target Language","ai-seo":"Keyword / Topic"};
+function aiUI(id,lbl,ph,prompt){return '<div class="tui"><div><div class="lbl">'+lbl+'</div><textarea id="'+id+'i" placeholder="'+ph+'"></textarea></div><button class="tbtn" onclick="aiC(\''+id+'\',\''+prompt+'\')">✨ Generate with AI</button><div class="aild" id="'+id+'l"><div class="spin"></div>AI generating...</div><div class="rbox" id="'+id+'o" style="min-height:75px">Result yahan...<button class="cbtn" onclick="cp2(\''+id+'o\')">Copy</button></div></div>';}
+aiTs.forEach(id=>{UIS[id]=()=>'<div class="tui"><div><div class="lbl">'+(aiL[id]||"Input")+'</div><textarea id="'+id+'i" placeholder="Yahan likhein..."></textarea></div><button class="tbtn" onclick="aiC(\''+id+'\',\''+(aiP[id]||"Help with:")+'\')" >✨ Generate</button><div class="aild" id="'+id+'l"><div class="spin"></div>Generating...</div><div class="rbox" id="'+id+'o" style="min-height:75px">Result...<button class="cbtn" onclick="cp2(\''+id+'o\')">Copy</button></div></div>';});
+
+function oT(id,encoded){
+  let t;try{t=JSON.parse(decodeURIComponent(encoded));}catch{return;}
+  if(t.ext){window.open(t.ext,"_blank");return;}
+  document.getElementById("mi").textContent=t.i||"🔧";
+  document.getElementById("mt").textContent=t.n;
+  document.getElementById("mdesc").textContent=t.d;
+  const ui=UIS[id];
+  document.getElementById("mbody").innerHTML=ui?ui():'<div style="text-align:center;padding:28px;color:var(--mut)"><div style="font-size:36px;margin-bottom:10px">'+t.i+'</div><p>Yeh tool browser mein available hai!</p></div>';
+  document.getElementById("modal").classList.add("open");
+  if(id==="pwd-gen")setTimeout(gPwd,80);
+  if(id==="calc-unit")setTimeout(updU,80);
+  if(id==="pomodoro")setTimeout(pomRst,80);
+  if(["qr-url","qr-text","qr-phone","qr-email","qr-maps","qr-fb","qr-ig","qr-yt","qr-tg"].includes(id))setTimeout(()=>gQR("https://nexoratools.com"),80);
+}
+function cmo(){document.getElementById("modal").classList.remove("open");}
+function cmoOut(e){if(e.target===document.getElementById("modal"))cmo();}
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){cmo();cso();}if((e.ctrlKey||e.metaKey)&&e.key==="k"){e.preventDefault();openSrch();}});
+
+// QR
+function gQR(t){if(!t)return;const c=document.getElementById("qrc");if(!c)return;const img=new Image();img.crossOrigin="anonymous";img.onload=()=>c.getContext("2d").drawImage(img,0,0,200,200);img.src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data="+encodeURIComponent(t)+"&color=F1F5FF&bgcolor=13151F";}
+function gWifi(){const s=document.getElementById("wssid")?.value||"",p=document.getElementById("wpass")?.value||"",t=document.getElementById("wsec")?.value||"WPA";gQR("WIFI:T:"+t+";S:"+s+";P:"+p+";;");}
+function gVC(){const n=document.getElementById("vcn")?.value||"",p=document.getElementById("vcp")?.value||"",e=document.getElementById("vce")?.value||"",o=document.getElementById("vco")?.value||"";gQR("BEGIN:VCARD\nVERSION:3.0\nFN:"+n+"\nTEL:"+p+"\nEMAIL:"+e+"\nORG:"+o+"\nEND:VCARD");}
+function dlQR(){const c=document.getElementById("qrc");if(!c)return;const a=document.createElement("a");a.download="nexora-qr.png";a.href=c.toDataURL();a.click();}
+function cpQR(){const c=document.getElementById("qrc");if(!c)return;c.toBlob(b=>{navigator.clipboard.write([new ClipboardItem({"image/png":b})]).catch(()=>alert("Browser support nahi"))});}
+
+// CALCULATORS
+let gm="e";
+function sM(el,m){el.closest(".chips").querySelectorAll(".chip").forEach(c=>c.classList.remove("on"));el.classList.add("on");["p1","p2","p3"].forEach(x=>{const d=document.getElementById(x);if(d)d.style.display=x===m?"block":"none";});}
+function sGM(el,m){el.closest(".chips").querySelectorAll(".chip").forEach(c=>c.classList.remove("on"));el.classList.add("on");gm=m;}
+function rp1(){const n=+document.getElementById("pn")?.value||0,p=+document.getElementById("pp")?.value||0;document.getElementById("pres").textContent=n+" ka "+p+"% = "+(n*p/100).toFixed(4);}
+function rp2(){const o=+document.getElementById("po")?.value||1,n=+document.getElementById("pnv")?.value||0;const c=((n-o)/o*100).toFixed(2);document.getElementById("pres").textContent="Change: "+(c>0?"+":"")+c+"%";}
+function rp3(){const x=+document.getElementById("px")?.value||0,y=+document.getElementById("py")?.value||1;document.getElementById("pres").textContent=x+" is "+y+"% of: "+(x/y*100).toFixed(4);}
+function rGST(){const a=+document.getElementById("ga")?.value||0,r=+document.getElementById("gr")?.value||17;let g,tot;if(gm==="e"){g=a*r/100;tot=a+g;}else{g=a-a/(1+r/100);tot=a;}document.getElementById("gres").textContent="Amount: Rs."+a.toLocaleString()+"\nGST("+r+"%): Rs."+g.toFixed(2)+"\nTotal: Rs."+tot.toFixed(2);}
+function rEMI(){const p=+document.getElementById("ep")?.value||0,r=+document.getElementById("er")?.value/12/100||0,n=+document.getElementById("en")?.value||1;const e=r?p*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1):p/n;document.getElementById("eres").textContent="Monthly EMI: Rs."+e.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,",")+"\nTotal: Rs."+(e*n).toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,",")+"\nInterest: Rs."+(e*n-p).toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,",");}
+function rProfit(){const c=+document.getElementById("cp")?.value||0,s=+document.getElementById("sp")?.value||0;const pr=s-c,pct=(pr/c*100).toFixed(2);document.getElementById("proft-r").textContent=(pr>=0?"✅ Profit":"❌ Loss")+": Rs."+Math.abs(pr).toLocaleString()+"\nMargin: "+Math.abs(pct)+"%";}
+function rDisc(){const p=+document.getElementById("dp")?.value||0,d=+document.getElementById("dd")?.value||0;const disc=p*d/100;document.getElementById("dres").textContent="Original: Rs."+p.toLocaleString()+"\nDiscount: Rs."+disc.toLocaleString()+"\nFinal: Rs."+(p-disc).toLocaleString();}
+function rBMI(){const w=+document.getElementById("bw")?.value||0,h=+document.getElementById("bh")?.value/100||1;const b=(w/(h*h)).toFixed(1);const cat=b<18.5?"Underweight 🔵":b<25?"Normal ✅":b<30?"Overweight 🟡":"Obese 🔴";document.getElementById("bres").textContent="BMI: "+b+"\nCategory: "+cat;}
+function rAge(){const d=new Date(document.getElementById("dob")?.value);if(isNaN(d))return;const now=new Date();let y=now.getFullYear()-d.getFullYear(),m=now.getMonth()-d.getMonth(),dy=now.getDate()-d.getDate();if(dy<0){m--;dy+=30;}if(m<0){y--;m+=12;}document.getElementById("ares").textContent="Age: "+y+" years, "+m+" months, "+dy+" days\nTotal Days: "+Math.floor((now-d)/86400000);}
+const FX={USD:1,PKR:278,EUR:0.92,GBP:0.79,AED:3.67,SAR:3.75,INR:83.5};
+function rCurr(){const a=+document.getElementById("ca")?.value||0,f=document.getElementById("cf")?.value,t=document.getElementById("ct")?.value;document.getElementById("cres").textContent=a+" "+f+" = "+(a/FX[f]*FX[t]).toFixed(4)+" "+t+"\n⚠️ Approximate rate";}
+const UNT={length:{m:1,km:0.001,cm:100,mm:1000,inch:39.37,ft:3.281,yd:1.094,mile:0.000621},weight:{kg:1,g:1000,lb:2.205,oz:35.274,ton:0.001,mg:1e6},area:{"m²":1,"km²":1e-6,"cm²":1e4,"ft²":10.764,acre:0.000247,hectare:1e-4},volume:{L:1,mL:1000,"m³":0.001,gallon:0.264,cup:4.227},speed:{"m/s":1,"km/h":3.6,mph:2.237,knot:1.944}};
+function updU(){const cat=document.getElementById("ucat")?.value||"length";const keys=Object.keys(UNT[cat]);["uf","ut"].forEach((id,i)=>{const s=document.getElementById(id);if(!s)return;s.innerHTML=keys.map(k=>'<option value="'+k+'">'+k+'</option>').join("");s.selectedIndex=i;});}
+function rUnit(){const cat=document.getElementById("ucat")?.value,v=+document.getElementById("uv")?.value||0,f=document.getElementById("uf")?.value,t=document.getElementById("ut")?.value;const u=UNT[cat];document.getElementById("ures").textContent=v+" "+f+" = "+(v/u[f]*u[t]).toFixed(6)+" "+t;}
+function rTax(){const i=+document.getElementById("ti")?.value||0;let t=0;if(i<=600000)t=0;else if(i<=1200000)t=(i-600000)*.025;else if(i<=2400000)t=15000+(i-1200000)*.125;else if(i<=3600000)t=165000+(i-2400000)*.2;else if(i<=6e6)t=405000+(i-3600000)*.25;else t=1005000+(i-6e6)*.35;document.getElementById("tres").textContent="Income: Rs."+i.toLocaleString()+"\nTax/yr: Rs."+t.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,",")+"\nTax/mo: Rs."+(t/12).toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,",")+"\nRate: "+(i?(t/i*100).toFixed(2):0)+"%";}
+function rSal(){const g=+document.getElementById("sg")?.value||0,t=g*+document.getElementById("st")?.value/100,e=g*+document.getElementById("se")?.value/100,o=+document.getElementById("sod")?.value||0;document.getElementById("salr").textContent="Gross: Rs."+g.toLocaleString()+"\nTax: Rs."+t.toFixed(0)+"\nEOBI: Rs."+e.toFixed(0)+"\nDeductions: Rs."+o+"\n────\nNet: Rs."+(g-t-e-o).toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,",");}
+function rFuel(){const k=+document.getElementById("fkm")?.value||0,a=+document.getElementById("fa")?.value||1,p=+document.getElementById("fp")?.value||0;document.getElementById("fuelr").textContent="Distance: "+k+"km\nFuel: "+(k/a).toFixed(2)+"L\nCost: Rs."+((k/a)*p).toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,",");}
+function rDate(){const s=new Date(document.getElementById("ds")?.value),e=new Date(document.getElementById("de")?.value);if(isNaN(s)||isNaN(e))return;const d=Math.abs(e-s),days=Math.floor(d/86400000);document.getElementById("dtres").textContent="Days: "+days+"\nWeeks: "+(days/7).toFixed(1)+"\nMonths: "+(days/30.44).toFixed(1);}
+function rMort(){const price=+document.getElementById("mpr")?.value||0,dp=+document.getElementById("mdp")?.value||0,r=+document.getElementById("mir")?.value/12/100||0,n=+document.getElementById("myr")?.value*12||0;const l=price-dp;const e=r?l*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1):l/n;document.getElementById("mres").textContent="Loan: Rs."+l.toLocaleString()+"\nEMI: Rs."+e.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,",")+"\nTotal: Rs."+(e*n).toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,",");}
+let sv="0",sop="",spv=0,snw=true;
+function scB(k){const d=document.getElementById("scd");if(!d||!k)return;if(k==="C"){sv="0";sop="";spv=0;snw=true;d.textContent="0";return;}if(k==="="){let r;const n=parseFloat(sv);if(sop==="+")r=spv+n;else if(sop==="-")r=spv-n;else if(sop==="×")r=spv*n;else if(sop==="÷")r=spv/n;else r=n;d.textContent=parseFloat(r.toFixed(10));sv=String(r);sop="";snw=true;return;}if(["+","-","×","÷","%"].includes(k)){spv=parseFloat(sv);sop=k;snw=true;return;}if(k==="⌫"){sv=sv.length>1?sv.slice(0,-1):"0";d.textContent=sv;return;}if(k==="+/-"){sv=String(-parseFloat(sv));d.textContent=sv;return;}if(k==="π"){sv=String(Math.PI);d.textContent=sv;return;}if(k==="√"){sv=String(Math.sqrt(parseFloat(sv)));d.textContent=sv;return;}if(["sin","cos","tan","log"].includes(k)){const v=parseFloat(sv);sv=String(+(k==="log"?Math.log10(v):Math[k](v*Math.PI/180)).toFixed(8));d.textContent=sv;return;}if(snw){sv=k==="."?"0.":k;snw=false;}else sv=sv==="0"&&k!=="."?k:sv+k;d.textContent=sv;}
+function gPwd(){const len=+document.getElementById("prng")?.value||16;let ch="";if(document.getElementById("pu")?.checked)ch+="ABCDEFGHIJKLMNOPQRSTUVWXYZ";if(document.getElementById("pl")?.checked)ch+="abcdefghijklmnopqrstuvwxyz";if(document.getElementById("pnum")?.checked)ch+="0123456789";if(document.getElementById("ps")?.checked)ch+="!@#$%^&*()_+-=";if(!ch)ch="abcdefghijklmnopqrstuvwxyz";let p="";for(let i=0;i<len;i++)p+=ch[~~(Math.random()*ch.length)];document.getElementById("pwdr").textContent=p;document.getElementById("pln").textContent=len;}
+function chkStr(p){const f=document.getElementById("sfill"),r=document.getElementById("sres");if(!f||!r)return;let s=0;if(p.length>=8)s++;if(p.length>=12)s++;if(/[A-Z]/.test(p))s++;if(/[a-z]/.test(p))s++;if(/[0-9]/.test(p))s++;if(/[^A-Za-z0-9]/.test(p))s++;const lv=["","Weak🔴","Fair🟠","Good🟡","Strong🟢","Very Strong💪","Excellent🏆"];const cl=["","#EF4444","#F97316","#EAB308","#22C55E","#10B981","#6366F1"];f.style.width=(s/6*100)+"%";f.style.background=cl[s]||cl[1];r.textContent="Strength: "+(lv[s]||lv[1])+"\nLength: "+p.length+" chars";}
+async function gHash(algo,outId){const t=document.getElementById("hin")?.value||"";const buf=await crypto.subtle.digest(algo,new TextEncoder().encode(t));document.getElementById(outId).textContent=Array.from(new Uint8Array(buf)).map(b=>b.toString(16).padStart(2,"0")).join("");}
+function b6E(){try{document.getElementById("b6o").textContent=btoa(unescape(encodeURIComponent(document.getElementById("b6i")?.value||"")));}catch(e){document.getElementById("b6o").textContent="Error: "+e.message;}}
+function b6D(){try{document.getElementById("b6o").textContent=decodeURIComponent(escape(atob(document.getElementById("b6i")?.value||"")));}catch{document.getElementById("b6o").textContent="❌ Invalid Base64";}}
+function uE(){document.getElementById("uo").textContent=encodeURIComponent(document.getElementById("ui")?.value||"");}
+function uD(){try{document.getElementById("uo").textContent=decodeURIComponent(document.getElementById("ui")?.value||"");}catch{document.getElementById("uo").textContent="❌ Invalid URL";}}
+function vEmail(){const e=document.getElementById("emi")?.value||"";document.getElementById("emres").textContent=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)?"✅ Valid\nDomain: "+e.split("@")[1]:"❌ Invalid email";}
+function gRand(){const l=+document.getElementById("rsl")?.value||32,t=document.getElementById("rst")?.value;const s={alnum:"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",alpha:"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",num:"0123456789",hex:"0123456789abcdef"};const c=s[t]||s.alnum;document.getElementById("rso").textContent=Array.from({length:l},()=>c[~~(Math.random()*c.length)]).join("");}
+function gUUID(){const n=+document.getElementById("un")?.value||1;document.getElementById("uuido").textContent=Array.from({length:n},()=>"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,c=>{const r=Math.random()*16|0;return(c==="x"?r:r&0x3|0x8).toString(16);})).join("\n");}
+function gAPIKey(){const l=+document.getElementById("akl")?.value||64,f=document.getElementById("akf")?.value;const b=new Uint8Array(l);crypto.getRandomValues(b);let k;if(f==="hex")k=Array.from(b).map(x=>x.toString(16).padStart(2,"0")).join("").slice(0,l);else if(f==="b64")k=btoa(String.fromCharCode(...b)).replace(/\+/g,"-").replace(/\//g,"_").replace(/=/g,"").slice(0,l);else k=Array.from(b).map(x=>"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"[x%62]).join("").slice(0,l);document.getElementById("ako").textContent=k;}
+async function gIP(){document.getElementById("ipres").textContent="Loading...";try{const r=await fetch("https://ipapi.co/json/");const d=await r.json();document.getElementById("ipres").textContent="IP: "+d.ip+"\nCity: "+d.city+"\nCountry: "+d.country_name+"\nISP: "+d.org;}catch{document.getElementById("ipres").textContent="❌ Could not fetch IP";}}
+let pomInt=null,pomSec=25*60,pomRun=false,pomTot=25*60;
+function pomTog(){pomRun=!pomRun;document.getElementById("pom-btn").textContent=pomRun?"⏸️ Pause":"▶️ Start";if(pomRun){pomInt=setInterval(()=>{pomSec--;if(pomSec<=0){clearInterval(pomInt);pomRun=false;document.getElementById("pom-btn").textContent="▶️ Start";alert("Time up! 🎉");pomSec=pomTot;}const m=~~(pomSec/60),s=pomSec%60;document.getElementById("pom-t").textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");},1000);}else clearInterval(pomInt);}
+function pomRst(){clearInterval(pomInt);pomRun=false;pomSec=pomTot;if(document.getElementById("pom-btn"))document.getElementById("pom-btn").textContent="▶️ Start";const m=~~(pomTot/60);if(document.getElementById("pom-t"))document.getElementById("pom-t").textContent=String(m).padStart(2,"0")+":00";}
+function pomSet(min,lbl,el){pomTot=min*60;pomSec=pomTot;pomRun=false;clearInterval(pomInt);if(document.getElementById("pom-btn"))document.getElementById("pom-btn").textContent="▶️ Start";if(document.getElementById("pom-t"))document.getElementById("pom-t").textContent=String(min).padStart(2,"0")+":00";if(document.getElementById("pom-lbl"))document.getElementById("pom-lbl").textContent=lbl;el.closest(".chips").querySelectorAll(".chip").forEach(c=>c.classList.remove("on"));el.classList.add("on");}
+let chatH=[];
+function sMsg(){const i=document.getElementById("ci"),b=document.getElementById("cb");if(!i||!b)return;const t=i.value.trim();if(!t)return;chatH.push({role:"user",content:t});const um=document.createElement("div");um.style.cssText="background:rgba(124,58,237,.2);border-radius:7px;padding:7px 11px;font-size:11.5px;align-self:flex-end;max-width:82%";um.textContent=t;b.appendChild(um);i.value="";b.scrollTop=b.scrollHeight;const am=document.createElement("div");am.style.cssText="background:var(--sur);border:1px solid var(--bdr);border-radius:7px;padding:7px 11px;font-size:11.5px;max-width:90%";am.textContent="Typing...";b.appendChild(am);b.scrollTop=b.scrollHeight;fetch("https://api.anthropic.com/v1/messages",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({model:"claude-sonnet-4-6",max_tokens:1000,system:"You are Nexora AI Tools assistant. Be helpful. Respond in Urdu or English based on user input.",messages:chatH})}).then(r=>r.json()).then(d=>{const rep=d.content?.[0]?.text||"Sorry, response nahi mili.";am.textContent=rep;chatH.push({role:"assistant",content:rep});b.scrollTop=b.scrollHeight;}).catch(e=>{am.textContent="❌ "+e.message;});}
+function aiC(id,prompt){const inp=document.getElementById(id+"i")?.value||"";if(!inp.trim()){alert("Input dein pehle!");return;}const ld=document.getElementById(id+"l"),out=document.getElementById(id+"o");if(ld)ld.classList.add("on");if(out)out.textContent="Generating...";fetch("https://api.anthropic.com/v1/messages",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({model:"claude-sonnet-4-6",max_tokens:1000,messages:[{role:"user",content:prompt+"\n\n"+inp+"\n\nRespond in same language as input (Urdu or English)."}]})}).then(r=>r.json()).then(d=>{if(out){out.innerHTML='<pre style="white-space:pre-wrap;font-family:var(--fn);font-size:12px">'+(d.content?.[0]?.text||"No response")+'</pre><button class="cbtn" onclick="cp2(\''+id+'o\')">Copy</button>';}if(ld)ld.classList.remove("on");}).catch(e=>{if(out)out.textContent="❌ "+e.message;if(ld)ld.classList.remove("on");});}
+function openSrch(){document.getElementById("so").classList.add("open");setTimeout(()=>{const i=document.getElementById("sinp");if(i){i.value="";i.focus();doSrch("");}},60);}
+function cso(){document.getElementById("so").classList.remove("open");}
+function csoOut(e){if(e.target===document.getElementById("so"))cso();}
+function doSrch(q){const r=q.toLowerCase().trim();const res=r?allT.filter(t=>(t.n||"").toLowerCase().includes(r)||(t.d||"").toLowerCase().includes(r)):allT.slice(0,12);const l=document.getElementById("sl");if(!res.length){l.innerHTML='<div style="text-align:center;padding:32px;color:var(--mut)">No tools found</div>';return;}l.innerHTML=res.slice(0,14).map(t=>'<div class="si" onclick="cso();oT(\''+t.id+'\',\''+encodeURIComponent(JSON.stringify({id:t.id,n:t.n,i:t.i,d:t.d,ext:t.ext||"",b:t.b||"free"}))+'\')"><div class="si-ic">'+t.i+'</div><div><div class="si-n">'+t.n+'</div><div class="si-c">'+t.catIco+" "+t.catNm+'</div></div></div>').join("");}
+function cp2(id){const el=document.getElementById(id);if(!el)return;navigator.clipboard.writeText(el.innerText||el.textContent).then(()=>{const b=el.querySelector(".cbtn");if(b){const o=b.textContent;b.textContent="✅ Copied!";setTimeout(()=>b.textContent=o,2000);}}).catch(()=>alert("Copy failed"));}
+</script>
+</body>
+</html>
